@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-11-28T06:01:40Z",
+  "generatedAt": "2026-11-29T05:15:31Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "232c59072938de5971effc2b46eb4ea163bd2680",
+      "commit": "8e00e6a76c32537f18ff852eb85b205df2603fb9",
       "coverage": {
         "filesScanned": 221,
         "linesScanned": 45318,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "0babe154b70f4931d969e908e97eccc5a8d654f8",
+      "commit": "fbe26955936c0af7c0c5616ca62ebbbf0f0de216",
       "coverage": {
         "filesScanned": 2665,
-        "linesScanned": 434432,
+        "linesScanned": 434410,
         "languages": [
           "javascript",
           "python"
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "cf8158bc25f5552c50ad131a5f0ce2dbc297789b",
+      "commit": "992e46f30904f0a226e5726d838c64a03202dd5d",
       "coverage": {
         "filesScanned": 1565,
-        "linesScanned": 484983,
+        "linesScanned": 484985,
         "languages": [
           "javascript",
           "python",
@@ -2193,14 +2193,14 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "f5cd8e178778e40dd7d30248ae6a069ddf97f1e2",
+      "commit": "38040cb8d485195bdea278dbcf8008b299c69f19",
       "coverage": {
-        "filesScanned": 13,
-        "linesScanned": 2343,
+        "filesScanned": 14,
+        "linesScanned": 2449,
         "languages": [
           "python"
         ],
-        "note": "Partial scan: 72% of this repo's 8,468 lines are rust, which this scanner cannot parse. The score covers the python code only and neither credits nor penalises the rust code."
+        "note": "Partial scan: 72% of this repo's 8,734 lines are rust, which this scanner cannot parse. The score covers the python code only and neither credits nor penalises the rust code."
       },
       "evidence": {
         "attestationHash": "sha256:c90e32d2bc82e2aae3cd12b4c3515730d49472270adbe76749af55f805a9b65b",
