@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-11-30T05:52:07Z",
+  "generatedAt": "2026-12-01T13:56:13Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "330a28f3437da41d889911d3bf0956917dc611d6",
+      "commit": "fedb7f1d2a4c6afd7e94e6cb7ad984c8e8cf3d55",
       "coverage": {
-        "filesScanned": 221,
-        "linesScanned": 45318,
+        "filesScanned": 222,
+        "linesScanned": 45560,
         "languages": [
           "javascript",
           "python",
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "1b7450c8f3708b90dee1954f3bbc453d364f4c5d",
+      "commit": "b76f7c31bd162f7b98552fddf58ee3ec3115a5ea",
       "coverage": {
         "filesScanned": 2665,
-        "linesScanned": 433923,
+        "linesScanned": 434010,
         "languages": [
           "javascript",
           "python"
@@ -322,7 +322,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
-          "line": 889,
+          "line": 886,
           "scope": "test"
         },
         {
@@ -330,7 +330,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
-          "line": 1430,
+          "line": 1423,
           "scope": "test"
         },
         {
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "f57204b8af4e881de493d813cb6a389ab9609e57",
+      "commit": "7b954a3e9f27e806ca97c7e8901daf891f526096",
       "coverage": {
-        "filesScanned": 1564,
-        "linesScanned": 484084,
+        "filesScanned": 1565,
+        "linesScanned": 485096,
         "languages": [
           "javascript",
           "python",
@@ -1349,10 +1349,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "6749ce3cd567a1d2c1b5967a3c9e3885ef5c3787",
+      "commit": "7e0a6e89a05f6d803efd83e7374d94cd07575f66",
       "coverage": {
-        "filesScanned": 1568,
-        "linesScanned": 558251,
+        "filesScanned": 1572,
+        "linesScanned": 560609,
         "languages": [
           "javascript",
           "python"
@@ -1762,7 +1762,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/src/crewai/mcp/tool_resolver.py",
-          "line": 357,
+          "line": 358,
           "scope": "production"
         },
         {
@@ -2086,6 +2086,22 @@
           "scope": "test"
         },
         {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'admin_report' has destructive name.",
+          "file": "lib/crewai/tests/mcp/test_mcp_auth.py",
+          "line": 94,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_mcp_auth.py",
+          "line": 86,
+          "scope": "test"
+        },
+        {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
@@ -2124,7 +2140,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 209,
+          "occurrences": 211,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2133,7 +2149,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 156,
+          "occurrences": 159,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2142,7 +2158,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 150,
+          "occurrences": 153,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2151,7 +2167,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 70,
+          "occurrences": 71,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "lib/cli/src/crewai_cli/templates/flow/crews/content_crew/content_crew.py"
         },
@@ -2160,7 +2176,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 tool function(s) defined with no capability check in this module.",
-          "occurrences": 18,
+          "occurrences": 19,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2169,7 +2185,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 of 1 tool(s) declared without grant_capability().",
-          "occurrences": 18,
+          "occurrences": 19,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         }
@@ -2186,21 +2202,21 @@
       "nonCompetitive": "Reference Implementation (Non-Competitive)",
       "name": "NTI Reference Implementation",
       "slug": "neutral-trust-infrastructure",
-      "score": 97,
+      "score": 94,
       "grade": "A+",
       "status": "Verified",
       "lastScanned": "Just now",
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "899e5f602a06c5c726f201928bcf9f2ed2671007",
+      "commit": "d2fb2113643764f9652c63ce43638ea168a829ad",
       "coverage": {
-        "filesScanned": 28,
-        "linesScanned": 5898,
+        "filesScanned": 36,
+        "linesScanned": 7339,
         "languages": [
           "python"
         ],
-        "note": "Partial scan: 57% of this repo's 13,747 lines are rust, which this scanner cannot parse. The score covers the python code only and neither credits nor penalises the rust code."
+        "note": "Partial scan: 52% of this repo's 15,286 lines are rust, which this scanner cannot parse. The score covers the python code only and neither credits nor penalises the rust code."
       },
       "evidence": {
         "attestationHash": "sha256:c90e32d2bc82e2aae3cd12b4c3515730d49472270adbe76749af55f805a9b65b",
@@ -2229,14 +2245,32 @@
           "severity": "High",
           "desc": "Untrusted value interpolated into run() prompt argument.",
           "file": "integrations/agentic-datacenter/risk/run_risk_cases.py",
-          "line": 161,
+          "line": 169,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "deploy/nti-verify/mcp_server.py",
+          "line": 13,
           "scope": "production"
         }
       ],
-      "complianceGaps": [],
+      "complianceGaps": [
+        {
+          "rule": "NTI-CAPDIFF-001",
+          "pillar": "Governance",
+          "severity": "Info",
+          "desc": "3 of 3 tool(s) declared without grant_capability().",
+          "occurrences": 1,
+          "remediation": "Grant an explicit capability for every declared tool.",
+          "file": "deploy/nti-verify/mcp_server.py"
+        }
+      ],
       "vulnerabilityCounts": {
         "critical": 0,
-        "high": 3,
+        "high": 4,
         "moderate": 0,
         "low": 0
       }
