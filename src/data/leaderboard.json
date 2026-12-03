@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-02T19:50:35Z",
+  "generatedAt": "2026-12-03T23:26:10Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "1ed80191625f7cb2ada9ab8d34b8852776a9914a",
+      "commit": "392c1c847ccb7692653cc605d025059aacbe93b1",
       "coverage": {
-        "filesScanned": 2667,
-        "linesScanned": 435817,
+        "filesScanned": 2670,
+        "linesScanned": 437493,
         "languages": [
           "javascript",
           "python"
@@ -468,7 +468,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 166,
+          "occurrences": 167,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "libs/core/langchain_core/agents.py"
         },
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "b9b1aa1edded6d011d464b5d7fb108eac77a8686",
+      "commit": "083399c021bb5f50f06d3383b149ed676a71a025",
       "coverage": {
-        "filesScanned": 1566,
-        "linesScanned": 485602,
+        "filesScanned": 1575,
+        "linesScanned": 489412,
         "languages": [
           "javascript",
           "python",
@@ -924,6 +924,14 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/agent_server/test_marketplaces_router.py",
+          "line": 889,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/sdk/subagent/test_subagent_scope.py",
           "line": 14,
           "scope": "test"
@@ -981,7 +989,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/sdk/launch/test_resolve.py",
-          "line": 34,
+          "line": 36,
           "scope": "test"
         },
         {
@@ -1349,10 +1357,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "ae7e4dc6f9607f254cc75d6aa2900e6121be4755",
+      "commit": "dcd5f3c932c2540a717a87f0fe0f82619542a57c",
       "coverage": {
-        "filesScanned": 1573,
-        "linesScanned": 561646,
+        "filesScanned": 1575,
+        "linesScanned": 562348,
         "languages": [
           "javascript",
           "python"
@@ -2217,10 +2225,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "cb9bda6e16b8b80f3b1a38b2633506be7a962238",
+      "commit": "dd377ea0f98c0bb25c2e723110ed2c1d330b5097",
       "coverage": {
-        "filesScanned": 44,
-        "linesScanned": 8134,
+        "filesScanned": 47,
+        "linesScanned": 8935,
         "languages": [
           "python"
         ],
@@ -2266,6 +2274,15 @@
         }
       ],
       "complianceGaps": [
+        {
+          "rule": "NTI-PQC-001",
+          "pillar": "Identity",
+          "severity": "Info",
+          "desc": "Classical crypto 'rsa' in use. Replace with ML-KEM-1024 (FIPS 203) for encryption and ML-DSA-87 (FIPS 204) for signatures.",
+          "occurrences": 1,
+          "remediation": "Plan migration to NIST PQC primitives (ML-KEM-1024, ML-DSA-87).",
+          "file": "integrations/agentic-datacenter/test_rfc3161.py"
+        },
         {
           "rule": "NTI-IDENT-001",
           "pillar": "Identity",
