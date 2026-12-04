@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-03T23:26:10Z",
+  "generatedAt": "2026-12-04T12:39:44Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -759,7 +759,7 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "083399c021bb5f50f06d3383b149ed676a71a025",
+      "commit": "6295d70fdb51f7f7fc6b89a68250cbc243d05251",
       "coverage": {
         "filesScanned": 1575,
         "linesScanned": 489412,
@@ -1357,10 +1357,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "dcd5f3c932c2540a717a87f0fe0f82619542a57c",
+      "commit": "e35890dd0ce28d21bf9d36aa70115891a08afaa6",
       "coverage": {
-        "filesScanned": 1575,
-        "linesScanned": 562348,
+        "filesScanned": 1576,
+        "linesScanned": 562564,
         "languages": [
           "javascript",
           "python"
@@ -2174,7 +2174,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 154,
+          "occurrences": 153,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2225,7 +2225,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "dd377ea0f98c0bb25c2e723110ed2c1d330b5097",
+      "commit": "c702e2d9c05c0fc178165b9c5e003fb5c259bc83",
       "coverage": {
         "filesScanned": 47,
         "linesScanned": 8935,
