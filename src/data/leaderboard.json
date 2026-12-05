@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-04T12:39:44Z",
+  "generatedAt": "2026-12-05T05:47:02Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "ce0cc72220dec4db258651a656bcac68fc7b1d87",
+      "commit": "fc69e74442ff87073316f102c8bf673cbde71a1a",
       "coverage": {
         "filesScanned": 228,
         "linesScanned": 48392,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "392c1c847ccb7692653cc605d025059aacbe93b1",
+      "commit": "92755211c7b991226b0ff42dfdfffce1b5c7968f",
       "coverage": {
-        "filesScanned": 2670,
-        "linesScanned": 437493,
+        "filesScanned": 2673,
+        "linesScanned": 438602,
         "languages": [
           "javascript",
           "python"
@@ -242,7 +242,7 @@
           "severity": "High",
           "desc": "Tool 'delete_file' has destructive name.",
           "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
-          "line": 2047,
+          "line": 2046,
           "scope": "test"
         },
         {
@@ -370,7 +370,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/standard-tests/langchain_tests/integration_tests/chat_models.py",
-          "line": 175,
+          "line": 174,
           "scope": "production"
         },
         {
@@ -378,7 +378,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/standard-tests/langchain_tests/integration_tests/chat_models.py",
-          "line": 2714,
+          "line": 2716,
           "scope": "production"
         },
         {
@@ -386,7 +386,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/standard-tests/langchain_tests/integration_tests/chat_models.py",
-          "line": 2915,
+          "line": 2917,
           "scope": "production"
         },
         {
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "6295d70fdb51f7f7fc6b89a68250cbc243d05251",
+      "commit": "1532bf1ec19b85c368b13560b9fe15ec8dbf4a08",
       "coverage": {
         "filesScanned": 1575,
-        "linesScanned": 489412,
+        "linesScanned": 490386,
         "languages": [
           "javascript",
           "python",
@@ -1357,10 +1357,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "e35890dd0ce28d21bf9d36aa70115891a08afaa6",
+      "commit": "4a8b2e56c9d81348f1cfc2eea899eb3e6c079946",
       "coverage": {
         "filesScanned": 1576,
-        "linesScanned": 562564,
+        "linesScanned": 562587,
         "languages": [
           "javascript",
           "python"
@@ -2225,10 +2225,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "c702e2d9c05c0fc178165b9c5e003fb5c259bc83",
+      "commit": "9a138f5272b24b4912b39a13f55e45d9f93905c2",
       "coverage": {
-        "filesScanned": 47,
-        "linesScanned": 8935,
+        "filesScanned": 48,
+        "linesScanned": 8989,
         "languages": [
           "python"
         ],
