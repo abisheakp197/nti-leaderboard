@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-07T05:54:47Z",
+  "generatedAt": "2026-12-08T09:33:44Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "d9ede5728314b026f1aa0449fd2c84a8fcbe2aae",
+      "commit": "a282797975a39a8479f0313b4538310eba030c28",
       "coverage": {
         "filesScanned": 229,
         "linesScanned": 48510,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "e33e22fd9fb5c12db39b26fe85f05e7539e16fff",
+      "commit": "7df1c492807897957a76410f82da7062afea782e",
       "coverage": {
         "filesScanned": 2674,
-        "linesScanned": 438854,
+        "linesScanned": 439133,
         "languages": [
           "javascript",
           "python"
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "02dd2e74373ec4ef05468a8ca21920243cc1ae93",
+      "commit": "de70c5630280c7060732ee0e0b23ecb0cfe12b7e",
       "coverage": {
-        "filesScanned": 1575,
-        "linesScanned": 490452,
+        "filesScanned": 1589,
+        "linesScanned": 495291,
         "languages": [
           "javascript",
           "python",
@@ -901,7 +901,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/agent_server/test_agent_profile_conv_start.py",
-          "line": 882,
+          "line": 883,
           "scope": "test"
         },
         {
@@ -989,7 +989,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/sdk/launch/test_resolve.py",
-          "line": 36,
+          "line": 37,
           "scope": "test"
         },
         {
@@ -1221,7 +1221,7 @@
           "severity": "High",
           "desc": "Concatenated path passed to remove()",
           "file": "openhands-sdk/openhands/sdk/context/view/properties/tool_call_matching.py",
-          "line": 93,
+          "line": 86,
           "scope": "production"
         },
         {
@@ -1261,7 +1261,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.post()",
           "file": "openhands-agent-server/openhands/agent_server/mcp_oauth_store.py",
-          "line": 268,
+          "line": 269,
           "scope": "production"
         },
         {
@@ -1279,7 +1279,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 418,
+          "occurrences": 421,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1288,7 +1288,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 351,
+          "occurrences": 354,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1297,7 +1297,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 343,
+          "occurrences": 346,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1306,7 +1306,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
-          "occurrences": 110,
+          "occurrences": 111,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "examples/01_standalone_sdk/52_dynamic_workflow.py"
         },
@@ -1357,10 +1357,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "4a8b2e56c9d81348f1cfc2eea899eb3e6c079946",
+      "commit": "f754383446c4e07b7703e7172db220f9be26dc22",
       "coverage": {
-        "filesScanned": 1576,
-        "linesScanned": 562587,
+        "filesScanned": 1579,
+        "linesScanned": 563480,
         "languages": [
           "javascript",
           "python"
@@ -2225,10 +2225,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "dc4c79ca90a36da50af5474622c10aad8d94e686",
+      "commit": "2917bb30fcc6b0d714377c356aca3fa62e7a5bf9",
       "coverage": {
-        "filesScanned": 53,
-        "linesScanned": 9654,
+        "filesScanned": 54,
+        "linesScanned": 9846,
         "languages": [
           "javascript",
           "python"
