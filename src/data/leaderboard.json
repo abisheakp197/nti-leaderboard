@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-08T09:33:44Z",
+  "generatedAt": "2026-12-09T09:15:29Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "a282797975a39a8479f0313b4538310eba030c28",
+      "commit": "24af187e5aa25459a320340557e728c3abdca15b",
       "coverage": {
         "filesScanned": 229,
         "linesScanned": 48510,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "7df1c492807897957a76410f82da7062afea782e",
+      "commit": "68cf43fd7ff7d6068aa0169f9906e24f43c50edf",
       "coverage": {
-        "filesScanned": 2674,
-        "linesScanned": 439133,
+        "filesScanned": 2675,
+        "linesScanned": 439911,
         "languages": [
           "javascript",
           "python"
@@ -202,7 +202,7 @@
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
           "file": "libs/langchain_v1/tests/unit_tests/mcp/test_adapter.py",
-          "line": 31,
+          "line": 32,
           "scope": "test"
         },
         {
@@ -226,7 +226,7 @@
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
           "file": "libs/langchain_v1/tests/unit_tests/mcp/test_tools.py",
-          "line": 62,
+          "line": 70,
           "scope": "test"
         },
         {
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "de70c5630280c7060732ee0e0b23ecb0cfe12b7e",
+      "commit": "46b64a59b05c9204644fd8b768e5e9f6c88b359b",
       "coverage": {
-        "filesScanned": 1589,
-        "linesScanned": 495291,
+        "filesScanned": 1591,
+        "linesScanned": 496216,
         "languages": [
           "javascript",
           "python",
@@ -1193,14 +1193,6 @@
           "scope": "production"
         },
         {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into completion() prompt argument.",
-          "file": "openhands-sdk/openhands/sdk/conversation/resolution.py",
-          "line": 315,
-          "scope": "production"
-        },
-        {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
@@ -1279,7 +1271,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 421,
+          "occurrences": 422,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1288,7 +1280,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 354,
+          "occurrences": 355,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1297,7 +1289,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 346,
+          "occurrences": 347,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1340,7 +1332,7 @@
       ],
       "vulnerabilityCounts": {
         "critical": 4,
-        "high": 14,
+        "high": 13,
         "moderate": 0,
         "low": 0
       }
@@ -1357,10 +1349,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "f754383446c4e07b7703e7172db220f9be26dc22",
+      "commit": "cdf35f1fc25e7aa9c7f76ebd8bb5a7c0e714e6ef",
       "coverage": {
-        "filesScanned": 1579,
-        "linesScanned": 563480,
+        "filesScanned": 1580,
+        "linesScanned": 563656,
         "languages": [
           "javascript",
           "python"
@@ -2225,10 +2217,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "2917bb30fcc6b0d714377c356aca3fa62e7a5bf9",
+      "commit": "dda5847e629b4a915e4565ddaee39ece489660c4",
       "coverage": {
-        "filesScanned": 54,
-        "linesScanned": 9846,
+        "filesScanned": 56,
+        "linesScanned": 10869,
         "languages": [
           "javascript",
           "python"
