@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-09T09:15:29Z",
+  "generatedAt": "2026-12-10T12:40:30Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "24af187e5aa25459a320340557e728c3abdca15b",
+      "commit": "c9b688d83c65ac1c97bd4d75f934d5d505697f81",
       "coverage": {
-        "filesScanned": 229,
-        "linesScanned": 48510,
+        "filesScanned": 230,
+        "linesScanned": 48528,
         "languages": [
           "javascript",
           "python",
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "68cf43fd7ff7d6068aa0169f9906e24f43c50edf",
+      "commit": "044f21ae568e54843150efb90db9fe2ce9aa12ce",
       "coverage": {
-        "filesScanned": 2675,
-        "linesScanned": 439911,
+        "filesScanned": 2678,
+        "linesScanned": 440811,
         "languages": [
           "javascript",
           "python"
@@ -468,7 +468,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 167,
+          "occurrences": 169,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "libs/core/langchain_core/agents.py"
         },
@@ -477,7 +477,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "75 tool function(s) defined with no capability check in this module.",
-          "occurrences": 66,
+          "occurrences": 67,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "libs/core/tests/unit_tests/test_tools.py"
         },
@@ -486,7 +486,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "40 of 40 tool(s) declared without grant_capability().",
-          "occurrences": 69,
+          "occurrences": 70,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "libs/core/tests/unit_tests/test_tools.py"
         },
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "46b64a59b05c9204644fd8b768e5e9f6c88b359b",
+      "commit": "1ba39e1aff61e5726e83992eef6458eeb60c9e73",
       "coverage": {
-        "filesScanned": 1591,
-        "linesScanned": 496216,
+        "filesScanned": 1611,
+        "linesScanned": 502239,
         "languages": [
           "javascript",
           "python",
@@ -989,7 +989,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/sdk/launch/test_resolve.py",
-          "line": 37,
+          "line": 40,
           "scope": "test"
         },
         {
@@ -1181,7 +1181,7 @@
           "severity": "Critical",
           "desc": "subprocess.Popen called with shell=True",
           "file": "openhands-sdk/openhands/sdk/hooks/executor.py",
-          "line": 518,
+          "line": 519,
           "scope": "production"
         },
         {
@@ -1189,7 +1189,7 @@
           "severity": "Critical",
           "desc": "subprocess.Popen called with shell=True",
           "file": "openhands-sdk/openhands/sdk/hooks/executor.py",
-          "line": 558,
+          "line": 559,
           "scope": "production"
         },
         {
@@ -1271,7 +1271,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 422,
+          "occurrences": 428,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1280,7 +1280,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 355,
+          "occurrences": 361,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1289,7 +1289,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 347,
+          "occurrences": 353,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1298,7 +1298,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
-          "occurrences": 111,
+          "occurrences": 115,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "examples/01_standalone_sdk/52_dynamic_workflow.py"
         },
@@ -1349,10 +1349,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "cdf35f1fc25e7aa9c7f76ebd8bb5a7c0e714e6ef",
+      "commit": "809e15d457b150019cd1da9bd325cc058d45892f",
       "coverage": {
-        "filesScanned": 1580,
-        "linesScanned": 563656,
+        "filesScanned": 1592,
+        "linesScanned": 568793,
         "languages": [
           "javascript",
           "python"
@@ -1482,7 +1482,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "lib/crewai-tools/src/crewai_tools/tools/brave_search_tool/brave_search_tool.py",
-          "line": 143,
+          "line": 153,
           "scope": "production"
         },
         {
@@ -1490,7 +1490,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "lib/crewai-tools/src/crewai_tools/tools/brave_search_tool/base.py",
-          "line": 190,
+          "line": 195,
           "scope": "production"
         },
         {
@@ -1546,7 +1546,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.post()",
           "file": "lib/crewai-tools/src/crewai_tools/tools/serper_scrape_website_tool/serper_scrape_website_tool.py",
-          "line": 59,
+          "line": 65,
           "scope": "production"
         },
         {
@@ -1554,7 +1554,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.post()",
           "file": "lib/crewai-tools/src/crewai_tools/tools/serper_dev_tool/serper_dev_tool.py",
-          "line": 257,
+          "line": 266,
           "scope": "production"
         },
         {
@@ -1602,7 +1602,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "lib/crewai-tools/src/crewai_tools/tools/serply_api_tool/serply_news_search_tool.py",
-          "line": 78,
+          "line": 89,
           "scope": "production"
         },
         {
@@ -2148,7 +2148,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 212,
+          "occurrences": 214,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2157,7 +2157,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 160,
+          "occurrences": 162,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2166,7 +2166,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 153,
+          "occurrences": 155,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2175,7 +2175,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 72,
+          "occurrences": 73,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "lib/cli/src/crewai_cli/templates/flow/crews/content_crew/content_crew.py"
         },
@@ -2184,7 +2184,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 tool function(s) defined with no capability check in this module.",
-          "occurrences": 19,
+          "occurrences": 20,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2193,7 +2193,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 of 1 tool(s) declared without grant_capability().",
-          "occurrences": 19,
+          "occurrences": 20,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         }
@@ -2217,7 +2217,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "dda5847e629b4a915e4565ddaee39ece489660c4",
+      "commit": "995d822118ef065eebd0fd38be591e6d5f7d108b",
       "coverage": {
         "filesScanned": 56,
         "linesScanned": 10869,
