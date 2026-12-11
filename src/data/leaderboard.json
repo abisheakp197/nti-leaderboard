@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-10T12:40:30Z",
+  "generatedAt": "2026-12-11T13:22:24Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "044f21ae568e54843150efb90db9fe2ce9aa12ce",
+      "commit": "8026ff076cee81e111c2deea4ab9e20d5c254fa7",
       "coverage": {
-        "filesScanned": 2678,
-        "linesScanned": 440811,
+        "filesScanned": 2681,
+        "linesScanned": 443535,
         "languages": [
           "javascript",
           "python"
@@ -477,7 +477,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "75 tool function(s) defined with no capability check in this module.",
-          "occurrences": 67,
+          "occurrences": 68,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "libs/core/tests/unit_tests/test_tools.py"
         },
@@ -486,7 +486,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "40 of 40 tool(s) declared without grant_capability().",
-          "occurrences": 70,
+          "occurrences": 71,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "libs/core/tests/unit_tests/test_tools.py"
         },
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "1ba39e1aff61e5726e83992eef6458eeb60c9e73",
+      "commit": "6b9d1f4b05f77eab229b1b8decdeb80bb29aa1ee",
       "coverage": {
-        "filesScanned": 1611,
-        "linesScanned": 502239,
+        "filesScanned": 1616,
+        "linesScanned": 503749,
         "languages": [
           "javascript",
           "python",
@@ -1271,7 +1271,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 428,
+          "occurrences": 429,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1280,7 +1280,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 361,
+          "occurrences": 362,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1289,7 +1289,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 353,
+          "occurrences": 354,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1349,10 +1349,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "809e15d457b150019cd1da9bd325cc058d45892f",
+      "commit": "577a09f41ae7ae922572a032ce6ecb055f992b8b",
       "coverage": {
-        "filesScanned": 1592,
-        "linesScanned": 568793,
+        "filesScanned": 1603,
+        "linesScanned": 573917,
         "languages": [
           "javascript",
           "python"
@@ -2148,7 +2148,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 214,
+          "occurrences": 219,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2157,7 +2157,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 162,
+          "occurrences": 167,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2166,7 +2166,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 155,
+          "occurrences": 160,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2175,7 +2175,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 73,
+          "occurrences": 75,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "lib/cli/src/crewai_cli/templates/flow/crews/content_crew/content_crew.py"
         },
@@ -2184,7 +2184,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 tool function(s) defined with no capability check in this module.",
-          "occurrences": 20,
+          "occurrences": 21,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2193,7 +2193,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 of 1 tool(s) declared without grant_capability().",
-          "occurrences": 20,
+          "occurrences": 21,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         }
