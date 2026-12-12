@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-11T13:22:24Z",
+  "generatedAt": "2026-12-12T13:28:37Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "c9b688d83c65ac1c97bd4d75f934d5d505697f81",
+      "commit": "3c764767febcb5ef68954d9c8d7c96506a11ca49",
       "coverage": {
         "filesScanned": 230,
         "linesScanned": 48528,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "8026ff076cee81e111c2deea4ab9e20d5c254fa7",
+      "commit": "f2904444fb3cb8fed68116f858ccfff21c9f152f",
       "coverage": {
         "filesScanned": 2681,
-        "linesScanned": 443535,
+        "linesScanned": 445265,
         "languages": [
           "javascript",
           "python"
@@ -306,7 +306,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/partners/openai/tests/integration_tests/chat_models/test_base.py",
-          "line": 787,
+          "line": 801,
           "scope": "test"
         },
         {
@@ -314,7 +314,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/partners/openai/tests/integration_tests/chat_models/test_base.py",
-          "line": 821,
+          "line": 835,
           "scope": "test"
         },
         {
@@ -477,7 +477,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "75 tool function(s) defined with no capability check in this module.",
-          "occurrences": 68,
+          "occurrences": 69,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "libs/core/tests/unit_tests/test_tools.py"
         },
@@ -486,7 +486,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "40 of 40 tool(s) declared without grant_capability().",
-          "occurrences": 71,
+          "occurrences": 72,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "libs/core/tests/unit_tests/test_tools.py"
         },
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "6b9d1f4b05f77eab229b1b8decdeb80bb29aa1ee",
+      "commit": "09115bcf248786797ef8182d69d863caacf8dc04",
       "coverage": {
-        "filesScanned": 1616,
-        "linesScanned": 503749,
+        "filesScanned": 1621,
+        "linesScanned": 505343,
         "languages": [
           "javascript",
           "python",
@@ -1271,7 +1271,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 429,
+          "occurrences": 430,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1280,7 +1280,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 362,
+          "occurrences": 363,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1289,7 +1289,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 354,
+          "occurrences": 355,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1349,10 +1349,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "577a09f41ae7ae922572a032ce6ecb055f992b8b",
+      "commit": "a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150",
       "coverage": {
-        "filesScanned": 1603,
-        "linesScanned": 573917,
+        "filesScanned": 1604,
+        "linesScanned": 574438,
         "languages": [
           "javascript",
           "python"
@@ -2217,7 +2217,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "995d822118ef065eebd0fd38be591e6d5f7d108b",
+      "commit": "599025b3e56c9c9d7e321fcad38885f79e3082f9",
       "coverage": {
         "filesScanned": 56,
         "linesScanned": 10869,
