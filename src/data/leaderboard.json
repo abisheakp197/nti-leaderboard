@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-14T12:07:04Z",
+  "generatedAt": "2026-12-15T18:01:30Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "cd91bf1caf0a45fa846268c331db242e8188a54c",
+      "commit": "d5c0738b8854db1732cd6091cf35c6eee915a2d6",
       "coverage": {
-        "filesScanned": 232,
-        "linesScanned": 48860,
+        "filesScanned": 233,
+        "linesScanned": 49129,
         "languages": [
           "javascript",
           "python",
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "71b1728b25546b36704cfdde23665a2b1019f044",
+      "commit": "7f785342578c8a3b0353fdf2fa25438c57c8f84c",
       "coverage": {
-        "filesScanned": 2681,
-        "linesScanned": 445229,
+        "filesScanned": 2684,
+        "linesScanned": 447282,
         "languages": [
           "javascript",
           "python"
@@ -266,7 +266,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/model-profiles/langchain_model_profiles/cli.py",
-          "line": 258,
+          "line": 305,
           "scope": "production"
         },
         {
@@ -468,7 +468,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 169,
+          "occurrences": 170,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "libs/core/langchain_core/agents.py"
         },
@@ -495,7 +495,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 53,
+          "occurrences": 54,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "libs/langchain_v1/tests/unit_tests/agents/test_system_message.py"
         },
@@ -504,7 +504,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 53,
+          "occurrences": 54,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "libs/langchain_v1/tests/unit_tests/agents/test_system_message.py"
         }
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "07323dd5b1dcac3e1ac2b0e69f75ecd9b5913279",
+      "commit": "e573b83e70dc78359d3569174fb7ff19c451d0c0",
       "coverage": {
-        "filesScanned": 1626,
-        "linesScanned": 507958,
+        "filesScanned": 1629,
+        "linesScanned": 511664,
         "languages": [
           "javascript",
           "python",
@@ -893,7 +893,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "openhands-workspace/openhands/workspace/cloud/workspace.py",
-          "line": 778,
+          "line": 779,
           "scope": "production"
         },
         {
@@ -929,6 +929,30 @@
           "scope": "test"
         },
         {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.post()",
+          "file": "tests/cross/test_remote_conversation_live_server.py",
+          "line": 1590,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.post()",
+          "file": "tests/cross/test_remote_conversation_live_server.py",
+          "line": 1595,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.post()",
+          "file": "tests/cross/test_remote_conversation_live_server.py",
+          "line": 1599,
+          "scope": "test"
+        },
+        {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
@@ -941,7 +965,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/sdk/subagent/test_subagent_registry.py",
-          "line": 960,
+          "line": 959,
           "scope": "test"
         },
         {
@@ -989,7 +1013,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "tests/sdk/launch/test_resolve.py",
-          "line": 40,
+          "line": 39,
           "scope": "test"
         },
         {
@@ -1271,7 +1295,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 432,
+          "occurrences": 433,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1280,7 +1304,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 365,
+          "occurrences": 366,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1289,7 +1313,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 357,
+          "occurrences": 358,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1349,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "c96c9b5b9fa530a26f490731e6b42833870de48d",
+      "commit": "17a3510d6b7d180f4148200ae7d33549e695006f",
       "coverage": {
-        "filesScanned": 1605,
-        "linesScanned": 574625,
+        "filesScanned": 1608,
+        "linesScanned": 575966,
         "languages": [
           "javascript",
           "python"
@@ -2148,7 +2172,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 219,
+          "occurrences": 222,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2157,7 +2181,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 167,
+          "occurrences": 168,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2166,7 +2190,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 160,
+          "occurrences": 161,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/age90_file_input_runner.py"
         },
@@ -2175,7 +2199,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 75,
+          "occurrences": 76,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "lib/cli/src/crewai_cli/templates/flow/crews/content_crew/content_crew.py"
         },
@@ -2217,7 +2241,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "7acf7d0739f3cf307a6fba97fa7edfc16a2b7e2e",
+      "commit": "012c9d68f061bd346685057a39011332666145bb",
       "coverage": {
         "filesScanned": 56,
         "linesScanned": 10869,
