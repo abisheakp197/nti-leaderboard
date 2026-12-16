@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-15T18:01:30Z",
+  "generatedAt": "2026-12-16T10:54:07Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "7f785342578c8a3b0353fdf2fa25438c57c8f84c",
+      "commit": "3ee2575da492966414032360e45f798945f730d2",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 447282,
+        "linesScanned": 447955,
         "languages": [
           "javascript",
           "python"
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "e573b83e70dc78359d3569174fb7ff19c451d0c0",
+      "commit": "c9a010beedcf6ef7a843035ee733c75b7eebda49",
       "coverage": {
-        "filesScanned": 1629,
-        "linesScanned": 511664,
+        "filesScanned": 1630,
+        "linesScanned": 512283,
         "languages": [
           "javascript",
           "python",
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "17a3510d6b7d180f4148200ae7d33549e695006f",
+      "commit": "7bd549d6349d2030b12dc9fb8f1cefb66479101a",
       "coverage": {
         "filesScanned": 1608,
-        "linesScanned": 575966,
+        "linesScanned": 575965,
         "languages": [
           "javascript",
           "python"
