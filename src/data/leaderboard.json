@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-16T10:54:07Z",
+  "generatedAt": "2026-12-17T04:27:03Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "d5c0738b8854db1732cd6091cf35c6eee915a2d6",
+      "commit": "5c577ba583c9860eff697e614dea20befde904ff",
       "coverage": {
         "filesScanned": 233,
         "linesScanned": 49129,
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "c9a010beedcf6ef7a843035ee733c75b7eebda49",
+      "commit": "172089cc49fd15788d2dd748340996392a466135",
       "coverage": {
         "filesScanned": 1630,
-        "linesScanned": 512283,
+        "linesScanned": 513076,
         "languages": [
           "javascript",
           "python",
@@ -1366,17 +1366,17 @@
       "nonCompetitive": null,
       "name": "CrewAI",
       "slug": "crewai",
-      "score": 80,
+      "score": 82,
       "grade": "B",
       "status": "Failing",
       "lastScanned": "Just now",
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "7bd549d6349d2030b12dc9fb8f1cefb66479101a",
+      "commit": "5b7c413bedd79ea45dc5648593983f53558292f1",
       "coverage": {
-        "filesScanned": 1608,
-        "linesScanned": 575965,
+        "filesScanned": 1615,
+        "linesScanned": 576850,
         "languages": [
           "javascript",
           "python"
@@ -1699,14 +1699,6 @@
           "desc": "A2A communication without identity verification.",
           "file": "lib/crewai/src/crewai/__init__.py",
           "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-DESER-001",
-          "severity": "Critical",
-          "desc": "Unsafe deserialization via pickle.load()",
-          "file": "lib/crewai/src/crewai/utilities/file_handler.py",
-          "line": 167,
           "scope": "production"
         },
         {
@@ -2223,7 +2215,7 @@
         }
       ],
       "vulnerabilityCounts": {
-        "critical": 4,
+        "critical": 3,
         "high": 67,
         "moderate": 0,
         "low": 0
