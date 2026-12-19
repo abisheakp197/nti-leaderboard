@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-18T03:44:12Z",
+  "generatedAt": "2026-12-19T03:41:33Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "5c577ba583c9860eff697e614dea20befde904ff",
+      "commit": "9340653ded7dd20ee5743f8ef6c0b4601ae1a313",
       "coverage": {
-        "filesScanned": 233,
-        "linesScanned": 49129,
+        "filesScanned": 234,
+        "linesScanned": 49163,
         "languages": [
           "javascript",
           "python",
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "b445d57f8171af0d5206035bc8ed8033009c39ae",
+      "commit": "849d7189db394b0287395d54f295448929a2f0b3",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 448681,
+        "linesScanned": 448680,
         "languages": [
           "javascript",
           "python"
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+      "commit": "bd0ca3b994fc672aa272062213d78c5bf0aa3b63",
       "coverage": {
-        "filesScanned": 1636,
-        "linesScanned": 514659,
+        "filesScanned": 1639,
+        "linesScanned": 515470,
         "languages": [
           "javascript",
           "python",
@@ -1295,7 +1295,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 438,
+          "occurrences": 440,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1304,7 +1304,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 371,
+          "occurrences": 372,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1313,7 +1313,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 363,
+          "occurrences": 364,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "9368f4b4328391b41043e591088d60ac89d879d5",
+      "commit": "a991e3cbfbcd22595192217a051bca421835755b",
       "coverage": {
-        "filesScanned": 1616,
-        "linesScanned": 578016,
+        "filesScanned": 1619,
+        "linesScanned": 578319,
         "languages": [
           "javascript",
           "python"
@@ -1402,7 +1402,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "lib/crewai-tools/src/crewai_tools/adapters/enterprise_adapter.py",
-          "line": 299,
+          "line": 296,
           "scope": "production"
         },
         {
@@ -2233,10 +2233,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "012c9d68f061bd346685057a39011332666145bb",
+      "commit": "96452e133decd90daeddfcdb1744e2f89ff51c3c",
       "coverage": {
-        "filesScanned": 56,
-        "linesScanned": 10869,
+        "filesScanned": 71,
+        "linesScanned": 14433,
         "languages": [
           "javascript",
           "python"
