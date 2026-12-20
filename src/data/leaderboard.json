@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-19T03:41:33Z",
+  "generatedAt": "2026-12-20T03:24:38Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "9340653ded7dd20ee5743f8ef6c0b4601ae1a313",
+      "commit": "557e7adfddb90391c353dfdacb8b757add7cd7d5",
       "coverage": {
         "filesScanned": 234,
         "linesScanned": 49163,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "849d7189db394b0287395d54f295448929a2f0b3",
+      "commit": "082b0557eddf943479e7e7f02776fe3d32f482b7",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 448680,
+        "linesScanned": 449027,
         "languages": [
           "javascript",
           "python"
@@ -759,7 +759,7 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "bd0ca3b994fc672aa272062213d78c5bf0aa3b63",
+      "commit": "e677905b39d15d3a112caa5f046aa98a39c72a1a",
       "coverage": {
         "filesScanned": 1639,
         "linesScanned": 515470,
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "a991e3cbfbcd22595192217a051bca421835755b",
+      "commit": "790ed0cdf355d1e55f1ebfc3b0c2e0b97e33efb4",
       "coverage": {
-        "filesScanned": 1619,
-        "linesScanned": 578319,
+        "filesScanned": 1620,
+        "linesScanned": 579303,
         "languages": [
           "javascript",
           "python"
@@ -1956,6 +1956,14 @@
           "file": "lib/crewai/src/crewai/memory/storage/kickoff_task_outputs_storage.py",
           "line": 163,
           "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/project/test_json_loader.py",
+          "line": 0,
+          "scope": "test"
         },
         {
           "rule": "SEC-CAP-001",
