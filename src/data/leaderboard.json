@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-20T03:24:38Z",
+  "generatedAt": "2026-12-21T03:44:50Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "557e7adfddb90391c353dfdacb8b757add7cd7d5",
+      "commit": "e4c15671a3eac3dd14c2ac5dc4fba1c19c7cf493",
       "coverage": {
-        "filesScanned": 234,
-        "linesScanned": 49163,
+        "filesScanned": 238,
+        "linesScanned": 49951,
         "languages": [
           "javascript",
           "python",
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "082b0557eddf943479e7e7f02776fe3d32f482b7",
+      "commit": "bb9a49069fb65ec02701e3b1daae607ffea67172",
       "coverage": {
-        "filesScanned": 2684,
-        "linesScanned": 449027,
+        "filesScanned": 2685,
+        "linesScanned": 449509,
         "languages": [
           "javascript",
           "python"
@@ -290,7 +290,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
-          "line": 886,
+          "line": 888,
           "scope": "test"
         },
         {
@@ -298,7 +298,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
-          "line": 1423,
+          "line": 1425,
           "scope": "test"
         },
         {
@@ -759,7 +759,7 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "e677905b39d15d3a112caa5f046aa98a39c72a1a",
+      "commit": "63e73d8d4e7512a898eae1ade6e19fb66251e717",
       "coverage": {
         "filesScanned": 1639,
         "linesScanned": 515470,
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "790ed0cdf355d1e55f1ebfc3b0c2e0b97e33efb4",
+      "commit": "2bb1c263cc929d83139bf4935ed4142f838515e2",
       "coverage": {
-        "filesScanned": 1620,
-        "linesScanned": 579303,
+        "filesScanned": 1631,
+        "linesScanned": 583316,
         "languages": [
           "javascript",
           "python"
@@ -1664,9 +1664,9 @@
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
-          "desc": "MCP client 'streamablehttp_client' constructed without authentication parameters.",
+          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
           "file": "lib/crewai/src/crewai/tools/mcp_tool_wrapper.py",
-          "line": 173,
+          "line": 167,
           "scope": "production"
         },
         {
@@ -1690,7 +1690,15 @@
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/src/crewai/mcp/tool_resolver.py",
-          "line": 358,
+          "line": 352,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
+          "file": "lib/crewai/src/crewai/mcp/client.py",
+          "line": 186,
           "scope": "production"
         },
         {
@@ -1934,14 +1942,6 @@
           "scope": "production"
         },
         {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'stdio_client' constructed without authentication parameters.",
-          "file": "lib/crewai/src/crewai/mcp/transports/stdio.py",
-          "line": 97,
-          "scope": "production"
-        },
-        {
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
@@ -2034,7 +2034,31 @@
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/tests/mcp/test_tool_result_content.py",
-          "line": 40,
+          "line": 64,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_conformance.py",
+          "line": 179,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_sse_transport.py",
+          "line": 89,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_session.py",
+          "line": 63,
           "scope": "test"
         },
         {
@@ -2042,7 +2066,7 @@
           "severity": "High",
           "desc": "Tool 'admin_report' has destructive name.",
           "file": "lib/crewai/tests/mcp/test_mcp_auth.py",
-          "line": 94,
+          "line": 97,
           "scope": "test"
         },
         {
@@ -2050,7 +2074,15 @@
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
           "file": "lib/crewai/tests/mcp/test_mcp_auth.py",
-          "line": 86,
+          "line": 89,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_stdio_transport.py",
+          "line": 64,
           "scope": "test"
         },
         {
@@ -2058,7 +2090,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/tests/mcp/test_client_connect_auth.py",
-          "line": 59,
+          "line": 84,
           "scope": "test"
         },
         {
@@ -2066,7 +2098,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/tests/mcp/test_client_tool_execution_auth.py",
-          "line": 39,
+          "line": 34,
           "scope": "test"
         },
         {
@@ -2075,6 +2107,14 @@
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/tests/mcp/test_client_server_info.py",
           "line": 11,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_http_transport.py",
+          "line": 46,
           "scope": "test"
         },
         {
@@ -2172,7 +2212,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 223,
+          "occurrences": 224,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2181,7 +2221,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 169,
+          "occurrences": 170,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2190,7 +2230,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 162,
+          "occurrences": 163,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2199,7 +2239,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 tool function(s) defined with no capability check in this module.",
-          "occurrences": 21,
+          "occurrences": 22,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2208,7 +2248,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 of 1 tool(s) declared without grant_capability().",
-          "occurrences": 21,
+          "occurrences": 22,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2241,10 +2281,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "96452e133decd90daeddfcdb1744e2f89ff51c3c",
+      "commit": "ad261618780d4624aebc45ae4eb9facc0cff1cc7",
       "coverage": {
-        "filesScanned": 71,
-        "linesScanned": 14433,
+        "filesScanned": 73,
+        "linesScanned": 15138,
         "languages": [
           "javascript",
           "python"
