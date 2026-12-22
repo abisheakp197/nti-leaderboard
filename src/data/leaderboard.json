@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-21T03:44:50Z",
+  "generatedAt": "2026-12-22T05:18:00Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "e4c15671a3eac3dd14c2ac5dc4fba1c19c7cf493",
+      "commit": "22f5ea909b18cb627d4d6d3f30e9d84f5d503904",
       "coverage": {
         "filesScanned": 238,
         "linesScanned": 49951,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "bb9a49069fb65ec02701e3b1daae607ffea67172",
+      "commit": "1c0963049474251aef388080b56f04926e5572ca",
       "coverage": {
-        "filesScanned": 2685,
-        "linesScanned": 449509,
+        "filesScanned": 2684,
+        "linesScanned": 450508,
         "languages": [
           "javascript",
           "python"
@@ -170,7 +170,7 @@
           "severity": "Critical",
           "desc": "Unsafe deserialization via pickle.loads()",
           "file": "libs/core/tests/unit_tests/test_tools.py",
-          "line": 4742,
+          "line": 4767,
           "scope": "test"
         },
         {
@@ -178,7 +178,7 @@
           "severity": "Critical",
           "desc": "Unsafe deserialization via pickle.loads()",
           "file": "libs/core/tests/unit_tests/test_tools.py",
-          "line": 4745,
+          "line": 4770,
           "scope": "test"
         },
         {
@@ -759,7 +759,7 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "63e73d8d4e7512a898eae1ade6e19fb66251e717",
+      "commit": "3c9210e89d1037d7371681409e040a0b59a7f252",
       "coverage": {
         "filesScanned": 1639,
         "linesScanned": 515470,
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "2bb1c263cc929d83139bf4935ed4142f838515e2",
+      "commit": "c776eaef8ba92a127e88e994bb2a64ba01674d0b",
       "coverage": {
-        "filesScanned": 1631,
-        "linesScanned": 583316,
+        "filesScanned": 1644,
+        "linesScanned": 586746,
         "languages": [
           "javascript",
           "python"
@@ -2212,7 +2212,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 224,
+          "occurrences": 226,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2221,7 +2221,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 170,
+          "occurrences": 172,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2230,7 +2230,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 163,
+          "occurrences": 165,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2239,7 +2239,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 tool function(s) defined with no capability check in this module.",
-          "occurrences": 22,
+          "occurrences": 23,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2248,7 +2248,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 of 1 tool(s) declared without grant_capability().",
-          "occurrences": 22,
+          "occurrences": 23,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2281,10 +2281,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "ad261618780d4624aebc45ae4eb9facc0cff1cc7",
+      "commit": "32a5c8accc1efbffce357043f4730ace722c9408",
       "coverage": {
-        "filesScanned": 73,
-        "linesScanned": 15138,
+        "filesScanned": 75,
+        "linesScanned": 15606,
         "languages": [
           "javascript",
           "python"
