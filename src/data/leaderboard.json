@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-22T05:18:00Z",
+  "generatedAt": "2026-12-23T04:35:22Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,7 +15,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "22f5ea909b18cb627d4d6d3f30e9d84f5d503904",
+      "commit": "b93a5ecd264a6bbc8cef05d66a2879ccb1cd2e75",
       "coverage": {
         "filesScanned": 238,
         "linesScanned": 49951,
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "1c0963049474251aef388080b56f04926e5572ca",
+      "commit": "eb1711ddbe53e70807fff52ec79f00dde14710c9",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 450508,
+        "linesScanned": 450934,
         "languages": [
           "javascript",
           "python"
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "3c9210e89d1037d7371681409e040a0b59a7f252",
+      "commit": "030faaab061e94cdffc3e9bd3d501580eb1ca156",
       "coverage": {
         "filesScanned": 1639,
-        "linesScanned": 515470,
+        "linesScanned": 516339,
         "languages": [
           "javascript",
           "python",
@@ -1322,7 +1322,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
-          "occurrences": 117,
+          "occurrences": 118,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "examples/01_standalone_sdk/48_conversation_fork.py"
         },
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "c776eaef8ba92a127e88e994bb2a64ba01674d0b",
+      "commit": "c9beff7a94e96fb305b37160ff6e1690f9787abf",
       "coverage": {
-        "filesScanned": 1644,
-        "linesScanned": 586746,
+        "filesScanned": 1647,
+        "linesScanned": 589763,
         "languages": [
           "javascript",
           "python"
@@ -1690,7 +1690,7 @@
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/src/crewai/mcp/tool_resolver.py",
-          "line": 352,
+          "line": 407,
           "scope": "production"
         },
         {
@@ -2212,7 +2212,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 226,
+          "occurrences": 228,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2221,7 +2221,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 172,
+          "occurrences": 174,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2230,7 +2230,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 165,
+          "occurrences": 167,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2257,7 +2257,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 76,
+          "occurrences": 78,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "lib/crewai/tests/test_artifacts.py"
         }
@@ -2281,10 +2281,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "32a5c8accc1efbffce357043f4730ace722c9408",
+      "commit": "ffe939ddfd1602e9e2fc8f185d003b1168dcbd1a",
       "coverage": {
-        "filesScanned": 75,
-        "linesScanned": 15606,
+        "filesScanned": 78,
+        "linesScanned": 16234,
         "languages": [
           "javascript",
           "python"
