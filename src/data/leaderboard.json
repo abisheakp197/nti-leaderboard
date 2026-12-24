@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-23T04:35:22Z",
+  "generatedAt": "2026-12-24T04:42:37Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "eb1711ddbe53e70807fff52ec79f00dde14710c9",
+      "commit": "5abfa68b15867ecdec53418d0234bfcf88245d6f",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 450934,
+        "linesScanned": 451036,
         "languages": [
           "javascript",
           "python"
@@ -210,7 +210,7 @@
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
           "file": "libs/langchain_v1/tests/unit_tests/mcp/test_tools.py",
-          "line": 70,
+          "line": 74,
           "scope": "test"
         },
         {
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "030faaab061e94cdffc3e9bd3d501580eb1ca156",
+      "commit": "124beb3f214c2f249559138079352b855e1ee330",
       "coverage": {
-        "filesScanned": 1639,
-        "linesScanned": 516339,
+        "filesScanned": 1651,
+        "linesScanned": 520900,
         "languages": [
           "javascript",
           "python",
@@ -885,7 +885,7 @@
           "severity": "High",
           "desc": "Untrusted value interpolated into completion() prompt argument.",
           "file": "openhands-sdk/openhands/sdk/conversation/goal/judge.py",
-          "line": 71,
+          "line": 72,
           "scope": "production"
         },
         {
@@ -1021,7 +1021,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.post()",
           "file": "tests/cross/test_remote_conversation_live_server.py",
-          "line": 1590,
+          "line": 1695,
           "scope": "test"
         },
         {
@@ -1029,7 +1029,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.post()",
           "file": "tests/cross/test_remote_conversation_live_server.py",
-          "line": 1595,
+          "line": 1700,
           "scope": "test"
         },
         {
@@ -1037,7 +1037,7 @@
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.post()",
           "file": "tests/cross/test_remote_conversation_live_server.py",
-          "line": 1599,
+          "line": 1704,
           "scope": "test"
         },
         {
@@ -1173,7 +1173,7 @@
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
           "file": "tests/sdk/mcp/test_create_mcp_tool.py",
-          "line": 821,
+          "line": 829,
           "scope": "test"
         },
         {
@@ -1295,7 +1295,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 440,
+          "occurrences": 447,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "tests/conftest.py"
         },
@@ -1304,7 +1304,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 372,
+          "occurrences": 376,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "tests/conftest.py"
         },
@@ -1313,7 +1313,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 364,
+          "occurrences": 370,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "tests/conftest.py"
         },
@@ -1322,7 +1322,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
-          "occurrences": 118,
+          "occurrences": 120,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "examples/01_standalone_sdk/48_conversation_fork.py"
         },
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "c9beff7a94e96fb305b37160ff6e1690f9787abf",
+      "commit": "31d70eca25f8a16fd649f126cf851bac710ca2ba",
       "coverage": {
-        "filesScanned": 1647,
-        "linesScanned": 589763,
+        "filesScanned": 1659,
+        "linesScanned": 595386,
         "languages": [
           "javascript",
           "python"
@@ -2001,6 +2001,14 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/agents/test_llm_routing.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
           "file": "lib/crewai/tests/agents/test_agent_spreadsheets.py",
           "line": 0,
           "scope": "test"
@@ -2212,7 +2220,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 228,
+          "occurrences": 232,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2221,7 +2229,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 174,
+          "occurrences": 177,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2230,7 +2238,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 167,
+          "occurrences": 170,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2239,7 +2247,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 tool function(s) defined with no capability check in this module.",
-          "occurrences": 23,
+          "occurrences": 26,
           "remediation": "Check an explicit capability grant before each tool invocation.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2248,7 +2256,7 @@
           "pillar": "Governance",
           "severity": "Info",
           "desc": "1 of 1 tool(s) declared without grant_capability().",
-          "occurrences": 23,
+          "occurrences": 26,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
         },
@@ -2257,9 +2265,18 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 78,
+          "occurrences": 81,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "lib/crewai/tests/test_artifacts.py"
+        },
+        {
+          "rule": "NTI-PQC-001",
+          "pillar": "Identity",
+          "severity": "Info",
+          "desc": "Classical crypto 'rsa' in use. Replace with ML-KEM-1024 (FIPS 203) for encryption and ML-DSA-87 (FIPS 204) for signatures.",
+          "occurrences": 1,
+          "remediation": "Plan migration to NIST PQC primitives (ML-KEM-1024, ML-DSA-87).",
+          "file": "lib/crewai/tests/a2a/test_server_schemes.py"
         }
       ],
       "vulnerabilityCounts": {
@@ -2274,20 +2291,21 @@
       "nonCompetitive": "Reference Implementation (Non-Competitive)",
       "name": "NTI Reference Implementation",
       "slug": "neutral-trust-infrastructure",
-      "score": 91,
-      "grade": "A+",
-      "status": "Verified",
+      "score": 89,
+      "grade": "B",
+      "status": "Failing",
       "lastScanned": "Just now",
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "ffe939ddfd1602e9e2fc8f185d003b1168dcbd1a",
+      "commit": "052dc9425fec0a1db02cf54e2d8b63cd5d3a968e",
       "coverage": {
-        "filesScanned": 78,
-        "linesScanned": 16234,
+        "filesScanned": 171,
+        "linesScanned": 32928,
         "languages": [
           "javascript",
-          "python"
+          "python",
+          "typescript"
         ],
         "note": null
       },
@@ -2303,6 +2321,38 @@
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
           "file": "deploy/nti-verify/mcp_server.py",
           "line": 13,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "deploy/nti-proxy/tests/test_http.py",
+          "line": 184,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "deploy/nti-proxy/tests/test_http.py",
+          "line": 192,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "deploy/nti-proxy/tests/test_http.py",
+          "line": 169,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "deploy/nti-proxy/ntiproxy/oidc.py",
+          "line": 135,
           "scope": "production"
         },
         {
@@ -2327,6 +2377,14 @@
           "desc": "Untrusted value interpolated into run() prompt argument.",
           "file": "integrations/agentic-datacenter/ar/run_fc_cases.py",
           "line": 234,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "packages/nti-three-domain/nti_domain/client.py",
+          "line": 66,
           "scope": "production"
         }
       ],
@@ -2379,7 +2437,7 @@
       ],
       "vulnerabilityCounts": {
         "critical": 0,
-        "high": 4,
+        "high": 6,
         "moderate": 0,
         "low": 0
       }
