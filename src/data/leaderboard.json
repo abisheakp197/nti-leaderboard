@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-26T04:20:50Z",
+  "generatedAt": "2026-12-27T04:00:21Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -141,10 +141,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "3e218566f2d6b0534ae47c30f834e23b57a4c545",
+      "commit": "81934f246e3dc226f68f247e7c1b400cf7495d10",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 451113,
+        "linesScanned": 451181,
         "languages": [
           "javascript",
           "python"
@@ -170,7 +170,7 @@
           "severity": "Critical",
           "desc": "Unsafe deserialization via pickle.loads()",
           "file": "libs/core/tests/unit_tests/test_tools.py",
-          "line": 4767,
+          "line": 4797,
           "scope": "test"
         },
         {
@@ -178,7 +178,7 @@
           "severity": "Critical",
           "desc": "Unsafe deserialization via pickle.loads()",
           "file": "libs/core/tests/unit_tests/test_tools.py",
-          "line": 4770,
+          "line": 4800,
           "scope": "test"
         },
         {
@@ -759,10 +759,10 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "a0ff958f9174a54133fcf6d9684913f7809cb5cf",
+      "commit": "4e5990987e4da6fad028d9f85552cbc078bc24bd",
       "coverage": {
-        "filesScanned": 1651,
-        "linesScanned": 520900,
+        "filesScanned": 1652,
+        "linesScanned": 520827,
         "languages": [
           "javascript",
           "python",
@@ -1322,7 +1322,7 @@
           "pillar": "Consensus",
           "severity": "Info",
           "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
-          "occurrences": 120,
+          "occurrences": 119,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
           "file": "examples/01_standalone_sdk/48_conversation_fork.py"
         },
@@ -1373,10 +1373,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "d5bde8b3e464faf44c47bf07a30d6aed84b31ff2",
+      "commit": "d9550449d269d6bad6c36ce68df1dbe9e4a3fd63",
       "coverage": {
         "filesScanned": 1665,
-        "linesScanned": 596765,
+        "linesScanned": 598095,
         "languages": [
           "javascript",
           "python"
@@ -2228,7 +2228,7 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 234,
+          "occurrences": 235,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2237,7 +2237,7 @@
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 179,
+          "occurrences": 180,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2246,7 +2246,7 @@
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 172,
+          "occurrences": 173,
           "remediation": "Persist agent state with a verifiable integrity check.",
           "file": "scripts/wharf_runner.py"
         },
@@ -2306,10 +2306,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "18563d5b6e1e249302d7833b3a7d61fb3e8b33ce",
+      "commit": "c15b9c5cb49047ac61aef3959d2585417b3eefa4",
       "coverage": {
-        "filesScanned": 210,
-        "linesScanned": 45231,
+        "filesScanned": 213,
+        "linesScanned": 46347,
         "languages": [
           "javascript",
           "python",
