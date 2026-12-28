@@ -1,136 +1,10 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-27T04:00:21Z",
+  "generatedAt": "2026-12-28T04:28:54Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
       "rank": 1,
-      "nonCompetitive": null,
-      "name": "aps-conformance-suite",
-      "slug": "aps-conformance-suite",
-      "score": 90,
-      "grade": "A+",
-      "status": "Verified",
-      "lastScanned": "Just now",
-      "trend": null,
-      "fix": null,
-      "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "707025950a2864fc54877c4d99576d4aa53fd951",
-      "coverage": {
-        "filesScanned": 238,
-        "linesScanned": 49951,
-        "languages": [
-          "javascript",
-          "python",
-          "typescript"
-        ],
-        "note": null
-      },
-      "evidence": {
-        "attestationHash": "sha256:f6b8adaa02943d9706061d8943c54726142ed9096bd2f7c8ae8087c3dfb71c26",
-        "signature": null,
-        "scannerVersion": "nti-scanner:0.2.2"
-      },
-      "findings": [
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "runners/aat_runner.py",
-          "line": 135,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp2.py",
-          "line": 65,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp_cond2.py",
-          "line": 29,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp2.py",
-          "line": 57,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp_cond2.py",
-          "line": 20,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "interop/hjs-bb6be62/run-rfc8785-witness.py",
-          "line": 10,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "interop/receipt-signature-veritasacta-verify-0.10.21-8f81e376/digests21.py",
-          "line": 4,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "Direct shell execution via os.popen",
-          "file": "interop/cryptovalid-opencore-aps-da95834/run_aps_da95834.py",
-          "line": 16,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
-          "line": 27,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
-          "line": 11,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
-          "line": 12,
-          "scope": "production"
-        }
-      ],
-      "complianceGaps": [],
-      "vulnerabilityCounts": {
-        "critical": 1,
-        "high": 10,
-        "moderate": 0,
-        "low": 0
-      }
-    },
-    {
-      "rank": 2,
       "nonCompetitive": null,
       "name": "LangChain",
       "slug": "langchain",
@@ -141,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "81934f246e3dc226f68f247e7c1b400cf7495d10",
+      "commit": "fa7da1c8db821b751c5a32814e9e89b2cba6ec54",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 451181,
+        "linesScanned": 451290,
         "languages": [
           "javascript",
           "python"
@@ -517,7 +391,7 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 2,
       "nonCompetitive": null,
       "name": "AutoGen",
       "slug": "autogen",
@@ -745,6 +619,227 @@
       }
     },
     {
+      "rank": 3,
+      "nonCompetitive": null,
+      "name": "aps-conformance-suite",
+      "slug": "aps-conformance-suite",
+      "score": 85,
+      "grade": "B",
+      "status": "Failing",
+      "lastScanned": "Just now",
+      "trend": null,
+      "fix": null,
+      "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
+      "commit": "51dfad1cc318f2c847ea473cffefae5a94d3544c",
+      "coverage": {
+        "filesScanned": 246,
+        "linesScanned": 50719,
+        "languages": [
+          "javascript",
+          "python",
+          "typescript"
+        ],
+        "note": null
+      },
+      "evidence": {
+        "attestationHash": "sha256:f6b8adaa02943d9706061d8943c54726142ed9096bd2f7c8ae8087c3dfb71c26",
+        "signature": null,
+        "scannerVersion": "nti-scanner:0.2.2"
+      },
+      "findings": [
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "runners/aat_runner.py",
+          "line": 135,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "candidates/aeoess-delegation-right-withdrawal/dr.py",
+          "line": 25,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "candidates/aeoess-critical-operation-approval/baolib.py",
+          "line": 19,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-critical-operation-approval/baolib.py",
+          "line": 33,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "candidates/aeoess-limited-use-and-parent-revocation/baolib.py",
+          "line": 19,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-limited-use-and-parent-revocation/baolib.py",
+          "line": 33,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp2.py",
+          "line": 65,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp_cond2.py",
+          "line": 29,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp2.py",
+          "line": 57,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp_cond2.py",
+          "line": 20,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "interop/hjs-bb6be62/run-rfc8785-witness.py",
+          "line": 10,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "interop/receipt-signature-veritasacta-verify-0.10.21-8f81e376/digests21.py",
+          "line": 4,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "Direct shell execution via os.popen",
+          "file": "interop/cryptovalid-opencore-aps-da95834/run_aps_da95834.py",
+          "line": 16,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
+          "line": 27,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
+          "line": 11,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
+          "line": 12,
+          "scope": "production"
+        }
+      ],
+      "complianceGaps": [
+        {
+          "rule": "NTI-IDENT-001",
+          "pillar": "Identity",
+          "severity": "Info",
+          "desc": "Agent declared with no cryptographic identity binding in this module.",
+          "occurrences": 2,
+          "remediation": "Bind each agent to a signing identity and verify it before use.",
+          "file": "candidates/aeoess-per-call-approval/shared_db.py"
+        },
+        {
+          "rule": "NTI-GOV-001",
+          "pillar": "Governance",
+          "severity": "Info",
+          "desc": "1 tool function(s) defined with no capability check in this module.",
+          "occurrences": 2,
+          "remediation": "Check an explicit capability grant before each tool invocation.",
+          "file": "candidates/aeoess-per-call-approval/shared_db.py"
+        },
+        {
+          "rule": "NTI-CAPDIFF-001",
+          "pillar": "Governance",
+          "severity": "Info",
+          "desc": "1 of 1 tool(s) declared without grant_capability().",
+          "occurrences": 2,
+          "remediation": "Grant an explicit capability for every declared tool.",
+          "file": "candidates/aeoess-per-call-approval/shared_db.py"
+        },
+        {
+          "rule": "NTI-CONS-001",
+          "pillar": "Consensus",
+          "severity": "Info",
+          "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
+          "occurrences": 1,
+          "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
+          "file": "candidates/aeoess-per-call-approval/harness.py"
+        },
+        {
+          "rule": "NTI-AUDIT-001",
+          "pillar": "Audit",
+          "severity": "Info",
+          "desc": "Agent constructed with no audit-trail implementation in this module.",
+          "occurrences": 1,
+          "remediation": "Record each agent action in an append-only, hash-chained log.",
+          "file": "candidates/aeoess-per-call-approval/harness.py"
+        },
+        {
+          "rule": "NTI-PERS-001",
+          "pillar": "Persistence",
+          "severity": "Info",
+          "desc": "Agent constructed with no integrity-verified state persistence in this module.",
+          "occurrences": 1,
+          "remediation": "Persist agent state with a verifiable integrity check.",
+          "file": "candidates/aeoess-per-call-approval/harness.py"
+        }
+      ],
+      "vulnerabilityCounts": {
+        "critical": 1,
+        "high": 15,
+        "moderate": 0,
+        "low": 0
+      }
+    },
+    {
       "rank": 4,
       "nonCompetitive": null,
       "name": "OpenHands SDK",
@@ -759,7 +854,7 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "4e5990987e4da6fad028d9f85552cbc078bc24bd",
+      "commit": "29b3f1b7f596732e7ef3c75aa9e08fbe6290df49",
       "coverage": {
         "filesScanned": 1652,
         "linesScanned": 520827,
@@ -1373,10 +1468,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "d9550449d269d6bad6c36ce68df1dbe9e4a3fd63",
+      "commit": "7122963e4f05905a6c9581f8669830f362b4c5a6",
       "coverage": {
         "filesScanned": 1665,
-        "linesScanned": 598095,
+        "linesScanned": 598646,
         "languages": [
           "javascript",
           "python"
@@ -2306,10 +2401,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "c15b9c5cb49047ac61aef3959d2585417b3eefa4",
+      "commit": "0735296823c43bafcc51ded3303e54a7a5fb5d85",
       "coverage": {
-        "filesScanned": 213,
-        "linesScanned": 46347,
+        "filesScanned": 218,
+        "linesScanned": 47623,
         "languages": [
           "javascript",
           "python",
