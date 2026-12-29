@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-28T04:28:54Z",
+  "generatedAt": "2026-12-29T05:44:11Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "fa7da1c8db821b751c5a32814e9e89b2cba6ec54",
+      "commit": "a561b67a812d4c5d4fb6fc2a108e7da8d6a1c68e",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 451290,
+        "linesScanned": 451356,
         "languages": [
           "javascript",
           "python"
@@ -854,7 +854,7 @@
         "label": "Apache-2.0 NTI wrapper for OpenHands"
       },
       "repoUrl": "https://github.com/OpenHands/software-agent-sdk",
-      "commit": "29b3f1b7f596732e7ef3c75aa9e08fbe6290df49",
+      "commit": "de083aaac0ffa744f25bca5ff09adcd10b892a57",
       "coverage": {
         "filesScanned": 1652,
         "linesScanned": 520827,
@@ -2401,10 +2401,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "0735296823c43bafcc51ded3303e54a7a5fb5d85",
+      "commit": "a02dee8d5369a1cf7598cb67065804c38f9899d0",
       "coverage": {
-        "filesScanned": 218,
-        "linesScanned": 47623,
+        "filesScanned": 227,
+        "linesScanned": 50467,
         "languages": [
           "javascript",
           "python",
