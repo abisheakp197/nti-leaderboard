@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-29T05:44:11Z",
+  "generatedAt": "2026-12-30T04:44:42Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "a561b67a812d4c5d4fb6fc2a108e7da8d6a1c68e",
+      "commit": "637122efe78a78436d97839227bbd2100c26db33",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 451356,
+        "linesScanned": 451237,
         "languages": [
           "javascript",
           "python"
@@ -630,7 +630,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "51dfad1cc318f2c847ea473cffefae5a94d3544c",
+      "commit": "b2f2aab835cc61b1c9622f71c9b9b3d58ad4bf11",
       "coverage": {
         "filesScanned": 246,
         "linesScanned": 50719,
@@ -2401,10 +2401,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "a02dee8d5369a1cf7598cb67065804c38f9899d0",
+      "commit": "f3d1454423fdeebf4e0efbaef8249e026874a042",
       "coverage": {
-        "filesScanned": 227,
-        "linesScanned": 50467,
+        "filesScanned": 235,
+        "linesScanned": 55397,
         "languages": [
           "javascript",
           "python",
