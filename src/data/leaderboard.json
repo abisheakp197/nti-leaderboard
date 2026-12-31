@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-30T04:44:42Z",
+  "generatedAt": "2026-12-31T04:50:09Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -630,7 +630,7 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite",
-      "commit": "b2f2aab835cc61b1c9622f71c9b9b3d58ad4bf11",
+      "commit": "db8af3c2cbf0afebdb51244be1cffe045ff9334a",
       "coverage": {
         "filesScanned": 246,
         "linesScanned": 50719,
@@ -2401,10 +2401,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "f3d1454423fdeebf4e0efbaef8249e026874a042",
+      "commit": "ad6ae7fd86aac8547e4ba857aa78a8aba6e4ec76",
       "coverage": {
-        "filesScanned": 235,
-        "linesScanned": 55397,
+        "filesScanned": 249,
+        "linesScanned": 62020,
         "languages": [
           "javascript",
           "python",
