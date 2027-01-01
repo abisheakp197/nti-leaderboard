@@ -1,6 +1,6 @@
 {
   "source": "NTI-Registry",
-  "generatedAt": "2026-12-31T04:50:09Z",
+  "generatedAt": "2027-01-01T05:06:10Z",
   "rubricVersion": "NTI-1.0",
   "entries": [
     {
@@ -15,10 +15,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/langchain-ai/langchain",
-      "commit": "637122efe78a78436d97839227bbd2100c26db33",
+      "commit": "08101315df9fb128c463ca30402b4764b51258a9",
       "coverage": {
         "filesScanned": 2684,
-        "linesScanned": 451237,
+        "linesScanned": 451272,
         "languages": [
           "javascript",
           "python"
@@ -31,110 +31,6 @@
         "scannerVersion": "nti-scanner:0.2.2"
       },
       "findings": [
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "libs/core/langchain_core/runnables/graph_mermaid.py",
-          "line": 501,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-DESER-001",
-          "severity": "Critical",
-          "desc": "Unsafe deserialization via pickle.loads()",
-          "file": "libs/core/tests/unit_tests/test_tools.py",
-          "line": 4797,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-DESER-001",
-          "severity": "Critical",
-          "desc": "Unsafe deserialization via pickle.loads()",
-          "file": "libs/core/tests/unit_tests/test_tools.py",
-          "line": 4800,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/langchain_v1/examples/mcp/_servers.py",
-          "line": 73,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "libs/langchain_v1/examples/mcp/_servers.py",
-          "line": 30,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_elicitation.py",
-          "line": 54,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_tools.py",
-          "line": 74,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_schema.py",
-          "line": 31,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_adapter.py",
-          "line": 32,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'admin_tool' has destructive name.",
-          "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/core/test_tools.py",
-          "line": 177,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_auto_mode.py",
-          "line": 90,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
-          "line": 2046,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "libs/langchain_v1/tests/integration_tests/mcp/test_protocol_eras.py",
-          "line": 46,
-          "scope": "test"
-        },
         {
           "rule": "SEC-SSRF-001",
           "severity": "High",
@@ -157,118 +53,6 @@
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/standard-tests/langchain_tests/integration_tests/chat_models.py",
           "line": 2917,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
-          "line": 888,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
-          "line": 1425,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/partners/openai/tests/unit_tests/middleware/test_auto_mode.py",
-          "line": 65,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "libs/partners/openai/tests/integration_tests/chat_models/test_base.py",
-          "line": 801,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "libs/partners/openai/tests/integration_tests/chat_models/test_base.py",
-          "line": 835,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/partners/openai/tests/integration_tests/middleware/test_auto_mode.py",
-          "line": 72,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "libs/partners/openai/langchain_openai/middleware/openai_moderation.py",
-          "line": 421,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "libs/partners/openai/langchain_openai/middleware/openai_moderation.py",
-          "line": 427,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "libs/partners/chroma/tests/integration_tests/test_vectorstores.py",
-          "line": 598,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-DESER-001",
-          "severity": "Critical",
-          "desc": "Unsafe deserialization via pickle.loads()",
-          "file": "libs/partners/typesafe/tests/unit_tests/test_errors.py",
-          "line": 211,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/partners/typesafe/tests/unit_tests/experimental/middleware/test_auto_mode.py",
-          "line": 88,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CAP-001",
-          "severity": "High",
-          "desc": "Tool 'delete_file' has destructive name.",
-          "file": "libs/partners/typesafe/tests/integration_tests/experimental/middleware/test_auto_mode.py",
-          "line": 44,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-SQL-001",
-          "severity": "Critical",
-          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
-          "file": "libs/langchain/langchain_classic/memory/entity.py",
-          "line": 420,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SQL-001",
-          "severity": "Critical",
-          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
-          "file": "libs/langchain/langchain_classic/memory/entity.py",
-          "line": 474,
           "scope": "production"
         },
         {
@@ -312,6 +96,22 @@
           "scope": "production"
         },
         {
+          "rule": "SEC-SQL-001",
+          "severity": "Critical",
+          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
+          "file": "libs/langchain/langchain_classic/memory/entity.py",
+          "line": 420,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SQL-001",
+          "severity": "Critical",
+          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
+          "file": "libs/langchain/langchain_classic/memory/entity.py",
+          "line": 474,
+          "scope": "production"
+        },
+        {
           "rule": "SEC-PROMPT-001",
           "severity": "High",
           "desc": "Untrusted value interpolated into create() prompt argument.",
@@ -330,6 +130,206 @@
         {
           "rule": "SEC-SSRF-001",
           "severity": "High",
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "libs/partners/chroma/tests/integration_tests/test_vectorstores.py",
+          "line": 598,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
+          "line": 888,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "libs/partners/anthropic/tests/integration_tests/test_chat_models.py",
+          "line": 1425,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "libs/partners/openai/langchain_openai/middleware/openai_moderation.py",
+          "line": 421,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "libs/partners/openai/langchain_openai/middleware/openai_moderation.py",
+          "line": 427,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "libs/partners/openai/tests/integration_tests/chat_models/test_base.py",
+          "line": 801,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "libs/partners/openai/tests/integration_tests/chat_models/test_base.py",
+          "line": 835,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/partners/openai/tests/integration_tests/middleware/test_auto_mode.py",
+          "line": 72,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/partners/openai/tests/unit_tests/middleware/test_auto_mode.py",
+          "line": 65,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-DESER-001",
+          "severity": "Critical",
+          "desc": "Unsafe deserialization via pickle.loads()",
+          "file": "libs/partners/typesafe/tests/unit_tests/test_errors.py",
+          "line": 211,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/partners/typesafe/tests/integration_tests/experimental/middleware/test_auto_mode.py",
+          "line": 44,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/partners/typesafe/tests/unit_tests/experimental/middleware/test_auto_mode.py",
+          "line": 88,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "libs/core/langchain_core/runnables/graph_mermaid.py",
+          "line": 501,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-DESER-001",
+          "severity": "Critical",
+          "desc": "Unsafe deserialization via pickle.loads()",
+          "file": "libs/core/tests/unit_tests/test_tools.py",
+          "line": 4797,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-DESER-001",
+          "severity": "Critical",
+          "desc": "Unsafe deserialization via pickle.loads()",
+          "file": "libs/core/tests/unit_tests/test_tools.py",
+          "line": 4800,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/langchain_v1/examples/mcp/_servers.py",
+          "line": 73,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "libs/langchain_v1/examples/mcp/_servers.py",
+          "line": 30,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "libs/langchain_v1/tests/integration_tests/mcp/test_protocol_eras.py",
+          "line": 46,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_schema.py",
+          "line": 31,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_tools.py",
+          "line": 74,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_elicitation.py",
+          "line": 54,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "libs/langchain_v1/tests/unit_tests/mcp/test_adapter.py",
+          "line": 32,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'admin_tool' has destructive name.",
+          "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/core/test_tools.py",
+          "line": 177,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_auto_mode.py",
+          "line": 90,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CAP-001",
+          "severity": "High",
+          "desc": "Tool 'delete_file' has destructive name.",
+          "file": "libs/langchain_v1/tests/unit_tests/agents/middleware/implementations/test_human_in_the_loop.py",
+          "line": 2046,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
           "file": "libs/model-profiles/langchain_model_profiles/cli.py",
           "line": 305,
@@ -338,31 +338,31 @@
       ],
       "complianceGaps": [
         {
+          "rule": "NTI-GOV-001",
+          "pillar": "Governance",
+          "severity": "Info",
+          "desc": "1 tool function(s) defined with no capability check in this module.",
+          "occurrences": 69,
+          "remediation": "Check an explicit capability grant before each tool invocation.",
+          "file": "libs/standard-tests/langchain_tests/unit_tests/chat_models.py"
+        },
+        {
+          "rule": "NTI-CAPDIFF-001",
+          "pillar": "Governance",
+          "severity": "Info",
+          "desc": "1 of 1 tool(s) declared without grant_capability().",
+          "occurrences": 72,
+          "remediation": "Grant an explicit capability for every declared tool.",
+          "file": "libs/standard-tests/langchain_tests/unit_tests/chat_models.py"
+        },
+        {
           "rule": "NTI-IDENT-001",
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
           "occurrences": 170,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
-          "file": "libs/core/langchain_core/agents.py"
-        },
-        {
-          "rule": "NTI-GOV-001",
-          "pillar": "Governance",
-          "severity": "Info",
-          "desc": "75 tool function(s) defined with no capability check in this module.",
-          "occurrences": 69,
-          "remediation": "Check an explicit capability grant before each tool invocation.",
-          "file": "libs/core/tests/unit_tests/test_tools.py"
-        },
-        {
-          "rule": "NTI-CAPDIFF-001",
-          "pillar": "Governance",
-          "severity": "Info",
-          "desc": "40 of 40 tool(s) declared without grant_capability().",
-          "occurrences": 72,
-          "remediation": "Grant an explicit capability for every declared tool.",
-          "file": "libs/core/tests/unit_tests/test_tools.py"
+          "file": "libs/standard-tests/langchain_tests/integration_tests/sandboxes.py"
         },
         {
           "rule": "NTI-AUDIT-001",
@@ -371,7 +371,7 @@
           "desc": "Agent constructed with no audit-trail implementation in this module.",
           "occurrences": 54,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
-          "file": "libs/langchain_v1/tests/unit_tests/agents/test_system_message.py"
+          "file": "libs/langchain/langchain_classic/agents/agent.py"
         },
         {
           "rule": "NTI-PERS-001",
@@ -380,7 +380,7 @@
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
           "occurrences": 54,
           "remediation": "Persist agent state with a verifiable integrity check.",
-          "file": "libs/langchain_v1/tests/unit_tests/agents/test_system_message.py"
+          "file": "libs/langchain/langchain_classic/agents/agent.py"
         }
       ],
       "vulnerabilityCounts": {
@@ -423,8 +423,80 @@
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
-          "file": "python/samples/agentchat_graphrag/app.py",
-          "line": 22,
+          "file": "python/packages/agbench/benchmarks/HumanEval/Scripts/init_tasks.py",
+          "line": 62,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "python/packages/agbench/src/agbench/linter/cli.py",
+          "line": 70,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "python/packages/autogen-ext/examples/mcp_example_server.py",
+          "line": 10,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "python/packages/autogen-ext/src/autogen_ext/tools/azure/_ai_search.py",
+          "line": 188,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "python/packages/autogen-ext/src/autogen_ext/tools/azure/_ai_search.py",
+          "line": 206,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'stdio_client' constructed without authentication parameters.",
+          "file": "python/packages/autogen-ext/src/autogen_ext/tools/mcp/_session.py",
+          "line": 23,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-DESER-001",
+          "severity": "Critical",
+          "desc": "Unsafe deserialization via pickle.load()",
+          "file": "python/packages/autogen-ext/src/autogen_ext/experimental/task_centric_memory/_string_similarity_map.py",
+          "line": 48,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-DESER-001",
+          "severity": "Critical",
+          "desc": "Unsafe deserialization via pickle.load()",
+          "file": "python/packages/autogen-ext/src/autogen_ext/experimental/task_centric_memory/_memory_bank.py",
+          "line": 82,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "python/packages/autogen-ext/src/autogen_ext/agents/azure/_azure_ai_agent.py",
+          "line": 882,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "python/packages/autogen-ext/src/autogen_ext/agents/openai/_openai_assistant_agent.py",
+          "line": 538,
           "scope": "production"
         },
         {
@@ -463,16 +535,16 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "python/packages/autogen-studio/tests/mcp/test_mcp_client.py",
-          "line": 142,
+          "file": "python/packages/autogen-studio/tests/mcp/test_mcp_websocket.py",
+          "line": 148,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "python/packages/autogen-studio/tests/mcp/test_mcp_websocket.py",
-          "line": 148,
+          "file": "python/packages/autogen-studio/tests/mcp/test_mcp_client.py",
+          "line": 142,
           "scope": "test"
         },
         {
@@ -484,83 +556,11 @@
           "scope": "test"
         },
         {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "python/packages/autogen-ext/examples/mcp_example_server.py",
-          "line": 10,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-DESER-001",
-          "severity": "Critical",
-          "desc": "Unsafe deserialization via pickle.load()",
-          "file": "python/packages/autogen-ext/src/autogen_ext/experimental/task_centric_memory/_memory_bank.py",
-          "line": 82,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-DESER-001",
-          "severity": "Critical",
-          "desc": "Unsafe deserialization via pickle.load()",
-          "file": "python/packages/autogen-ext/src/autogen_ext/experimental/task_centric_memory/_string_similarity_map.py",
-          "line": 48,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "python/packages/autogen-ext/src/autogen_ext/agents/azure/_azure_ai_agent.py",
-          "line": 882,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "python/packages/autogen-ext/src/autogen_ext/agents/openai/_openai_assistant_agent.py",
-          "line": 538,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "python/packages/autogen-ext/src/autogen_ext/tools/azure/_ai_search.py",
-          "line": 188,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "python/packages/autogen-ext/src/autogen_ext/tools/azure/_ai_search.py",
-          "line": 206,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'stdio_client' constructed without authentication parameters.",
-          "file": "python/packages/autogen-ext/src/autogen_ext/tools/mcp/_session.py",
-          "line": 23,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "python/packages/agbench/src/agbench/linter/cli.py",
-          "line": 70,
-          "scope": "production"
-        },
-        {
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
-          "file": "python/packages/agbench/benchmarks/HumanEval/Scripts/init_tasks.py",
-          "line": 62,
+          "file": "python/samples/agentchat_graphrag/app.py",
+          "line": 22,
           "scope": "production"
         }
       ],
@@ -572,7 +572,7 @@
           "desc": "Agent declared with no cryptographic identity binding in this module.",
           "occurrences": 109,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
-          "file": "python/samples/core_chainlit/app_agent.py"
+          "file": "python/packages/agbench/benchmarks/process_logs.py"
         },
         {
           "rule": "NTI-AUDIT-001",
@@ -581,7 +581,7 @@
           "desc": "Agent constructed with no audit-trail implementation in this module.",
           "occurrences": 96,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
-          "file": "python/samples/core_chainlit/app_agent.py"
+          "file": "python/packages/agbench/benchmarks/GAIA/Templates/SelectorGroupChat/scenario.py"
         },
         {
           "rule": "NTI-PERS-001",
@@ -590,7 +590,7 @@
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
           "occurrences": 70,
           "remediation": "Persist agent state with a verifiable integrity check.",
-          "file": "python/samples/core_chainlit/app_agent.py"
+          "file": "python/packages/agbench/benchmarks/GAIA/Templates/SelectorGroupChat/scenario.py"
         },
         {
           "rule": "NTI-GOV-001",
@@ -656,78 +656,6 @@
           "scope": "production"
         },
         {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "candidates/aeoess-delegation-right-withdrawal/dr.py",
-          "line": 25,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "candidates/aeoess-critical-operation-approval/baolib.py",
-          "line": 19,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-critical-operation-approval/baolib.py",
-          "line": 33,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PATH-001",
-          "severity": "High",
-          "desc": "Concatenated path passed to open()",
-          "file": "candidates/aeoess-limited-use-and-parent-revocation/baolib.py",
-          "line": 19,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-limited-use-and-parent-revocation/baolib.py",
-          "line": 33,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp2.py",
-          "line": 65,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp_cond2.py",
-          "line": 29,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp2.py",
-          "line": 57,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp_cond2.py",
-          "line": 20,
-          "scope": "production"
-        },
-        {
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to urllib.request.urlopen()",
@@ -773,6 +701,78 @@
           "desc": "Concatenated path passed to open()",
           "file": "interop/wasmagent-aep-2026-09-13-03/adapter/build-matrix.py",
           "line": 12,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "candidates/aeoess-critical-operation-approval/baolib.py",
+          "line": 19,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-critical-operation-approval/baolib.py",
+          "line": 33,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "candidates/aeoess-delegation-right-withdrawal/dr.py",
+          "line": 25,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PATH-001",
+          "severity": "High",
+          "desc": "Concatenated path passed to open()",
+          "file": "candidates/aeoess-limited-use-and-parent-revocation/baolib.py",
+          "line": 19,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-limited-use-and-parent-revocation/baolib.py",
+          "line": 33,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp_cond2.py",
+          "line": 29,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness-r2.2/rp2.py",
+          "line": 65,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp_cond2.py",
+          "line": 20,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "candidates/aeoess-relationship-revocation-propagation/harness/rp2.py",
+          "line": 57,
           "scope": "production"
         }
       ],
@@ -890,33 +890,9 @@
         {
           "rule": "SEC-PROMPT-001",
           "severity": "High",
-          "desc": "Untrusted value interpolated into acompletion() prompt argument.",
-          "file": "openhands-tools/openhands/tools/tom_consult/llm_client.py",
-          "line": 87,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into acompletion() prompt argument.",
-          "file": "openhands-tools/openhands/tools/tom_consult/llm_client.py",
-          "line": 109,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into completion() prompt argument.",
-          "file": "openhands-tools/openhands/tools/tom_consult/llm_client.py",
-          "line": 154,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.Popen called with shell=True",
-          "file": "openhands-tools/openhands/tools/file_editor/utils/shell.py",
-          "line": 35,
+          "desc": "Untrusted value interpolated into generate() prompt argument.",
+          "file": "openhands-sdk/openhands/sdk/llm/cleanup_profile.py",
+          "line": 131,
           "scope": "production"
         },
         {
@@ -936,14 +912,6 @@
           "scope": "production"
         },
         {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "openhands-sdk/openhands/sdk/skills/execute.py",
-          "line": 66,
-          "scope": "production"
-        },
-        {
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to httpx.get()",
@@ -960,11 +928,19 @@
           "scope": "production"
         },
         {
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "openhands-sdk/openhands/sdk/skills/execute.py",
+          "line": 66,
+          "scope": "production"
+        },
+        {
           "rule": "SEC-PROMPT-001",
           "severity": "High",
-          "desc": "Untrusted value interpolated into generate() prompt argument.",
-          "file": "openhands-sdk/openhands/sdk/llm/cleanup_profile.py",
-          "line": 131,
+          "desc": "Untrusted value interpolated into completion() prompt argument.",
+          "file": "openhands-sdk/openhands/sdk/conversation/goal/judge.py",
+          "line": 72,
           "scope": "production"
         },
         {
@@ -979,9 +955,9 @@
           "rule": "SEC-PROMPT-001",
           "severity": "High",
           "desc": "Untrusted value interpolated into completion() prompt argument.",
-          "file": "openhands-sdk/openhands/sdk/conversation/goal/judge.py",
-          "line": 72,
-          "scope": "production"
+          "file": "examples/01_standalone_sdk/21_generate_extraneous_conversation_costs.py",
+          "line": 73,
+          "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
@@ -995,8 +971,8 @@
           "rule": "SEC-PROMPT-001",
           "severity": "High",
           "desc": "Untrusted value interpolated into completion() prompt argument.",
-          "file": "examples/01_standalone_sdk/21_generate_extraneous_conversation_costs.py",
-          "line": 73,
+          "file": "examples/01_standalone_sdk/05_use_llm_registry.py",
+          "line": 78,
           "scope": "test"
         },
         {
@@ -1016,11 +992,11 @@
           "scope": "test"
         },
         {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into completion() prompt argument.",
-          "file": "examples/01_standalone_sdk/05_use_llm_registry.py",
-          "line": 78,
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "Direct shell execution via os.system",
+          "file": "examples/01_standalone_sdk/33_hooks/main.py",
+          "line": 46,
           "scope": "test"
         },
         {
@@ -1072,12 +1048,60 @@
           "scope": "test"
         },
         {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.post()",
+          "file": "openhands-agent-server/openhands/agent_server/mcp_oauth_store.py",
+          "line": 269,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "openhands-agent-server/openhands/agent_server/canvas_extensions/backend.py",
+          "line": 799,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "openhands-workspace/openhands/workspace/cloud/workspace.py",
+          "line": 779,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into acompletion() prompt argument.",
+          "file": "openhands-tools/openhands/tools/tom_consult/llm_client.py",
+          "line": 87,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into acompletion() prompt argument.",
+          "file": "openhands-tools/openhands/tools/tom_consult/llm_client.py",
+          "line": 109,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into completion() prompt argument.",
+          "file": "openhands-tools/openhands/tools/tom_consult/llm_client.py",
+          "line": 154,
+          "scope": "production"
+        },
+        {
           "rule": "SEC-CMD-001",
           "severity": "Critical",
-          "desc": "Direct shell execution via os.system",
-          "file": "examples/01_standalone_sdk/33_hooks/main.py",
-          "line": 46,
-          "scope": "test"
+          "desc": "subprocess.Popen called with shell=True",
+          "file": "openhands-tools/openhands/tools/file_editor/utils/shell.py",
+          "line": 35,
+          "scope": "production"
         },
         {
           "rule": "SEC-MCP-001",
@@ -1139,24 +1163,104 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/subagent/test_subagent_registry.py",
-          "line": 959,
+          "file": "tests/agent_server/docker_runtime/test_mediation.py",
+          "line": 164,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "tests/tools/task/mcp_echo_server.py",
+          "line": 20,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/subagent/test_subagent_schema.py",
-          "line": 380,
+          "file": "tests/tools/task/test_sub_agent_scope.py",
+          "line": 50,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/subagent/test_subagent_scope.py",
-          "line": 14,
+          "file": "tests/tools/task/test_mcp_inheritance.py",
+          "line": 91,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "tests/tools/browser_use/test_browser_executor_e2e.py",
+          "line": 143,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/conversation/test_base_state_single_source.py",
+          "line": 96,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/conversation/test_local_conversation_plugins.py",
+          "line": 2077,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/conversation/test_local_conversation_mcp.py",
+          "line": 177,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/plugin/test_plugin_merging.py",
+          "line": 177,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/plugin/test_agent_plugins_mcp.py",
+          "line": 602,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/launch/test_resolve.py",
+          "line": 39,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
+          "file": "tests/sdk/launch/test_field_ownership.py",
+          "line": 287,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "tests/sdk/agent/test_tool_call_compatibility.py",
+          "line": 55,
           "scope": "test"
         },
         {
@@ -1187,96 +1291,32 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/plugin/test_plugin_merging.py",
-          "line": 177,
+          "file": "tests/sdk/subagent/test_subagent_registry.py",
+          "line": 959,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/plugin/test_agent_plugins_mcp.py",
-          "line": 602,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "tests/sdk/git/test_git_utils.py",
-          "line": 12,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "tests/sdk/git/test_git_changes.py",
-          "line": 21,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "tests/sdk/git/test_git_commits.py",
-          "line": 22,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "tests/sdk/git/test_git_diff.py",
-          "line": 16,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "tests/sdk/agent/test_tool_call_compatibility.py",
-          "line": 55,
+          "file": "tests/sdk/subagent/test_subagent_scope.py",
+          "line": 14,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/conversation/test_local_conversation_plugins.py",
-          "line": 2077,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/conversation/test_local_conversation_mcp.py",
-          "line": 177,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/conversation/test_base_state_single_source.py",
-          "line": 96,
+          "file": "tests/sdk/subagent/test_subagent_schema.py",
+          "line": 380,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "tests/sdk/mcp/test_create_mcp_tool.py",
-          "line": 829,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "tests/sdk/mcp/test_mcp_session_persistence.py",
-          "line": 32,
+          "file": "tests/sdk/mcp/stdio_test_server.py",
+          "line": 9,
           "scope": "test"
         },
         {
@@ -1291,6 +1331,14 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
+          "file": "tests/sdk/mcp/test_create_mcp_tool.py",
+          "line": 829,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
           "file": "tests/sdk/mcp/test_stateful_mcp.py",
           "line": 42,
           "scope": "test"
@@ -1299,89 +1347,41 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "tests/sdk/mcp/stdio_test_server.py",
-          "line": 9,
+          "file": "tests/sdk/mcp/test_mcp_session_persistence.py",
+          "line": 32,
           "scope": "test"
         },
         {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/launch/test_resolve.py",
-          "line": 39,
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "tests/sdk/git/test_git_utils.py",
+          "line": 12,
           "scope": "test"
         },
         {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/sdk/launch/test_field_ownership.py",
-          "line": 287,
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "tests/sdk/git/test_git_diff.py",
+          "line": 16,
           "scope": "test"
         },
         {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "tests/tools/browser_use/test_browser_executor_e2e.py",
-          "line": 143,
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "tests/sdk/git/test_git_commits.py",
+          "line": 22,
           "scope": "test"
         },
         {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'fastmcp' constructed without authentication parameters.",
-          "file": "tests/tools/task/mcp_echo_server.py",
-          "line": 20,
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "tests/sdk/git/test_git_changes.py",
+          "line": 21,
           "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/tools/task/test_sub_agent_scope.py",
-          "line": 50,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/tools/task/test_mcp_inheritance.py",
-          "line": 91,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "tests/agent_server/docker_runtime/test_mediation.py",
-          "line": 164,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.post()",
-          "file": "openhands-agent-server/openhands/agent_server/mcp_oauth_store.py",
-          "line": 269,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "openhands-agent-server/openhands/agent_server/canvas_extensions/backend.py",
-          "line": 799,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpserver' constructed without authentication parameters.",
-          "file": "openhands-workspace/openhands/workspace/cloud/workspace.py",
-          "line": 779,
-          "scope": "production"
         }
       ],
       "complianceGaps": [
@@ -1419,7 +1419,7 @@
           "desc": "Multi-agent system (2 agents) with no consensus or arbitration step.",
           "occurrences": 119,
           "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
-          "file": "examples/01_standalone_sdk/48_conversation_fork.py"
+          "file": "examples/01_standalone_sdk/32_configurable_security_policy.py"
         },
         {
           "rule": "NTI-GOV-001",
@@ -1468,10 +1468,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/crewAIInc/crewAI",
-      "commit": "7122963e4f05905a6c9581f8669830f362b4c5a6",
+      "commit": "ca3e1592bab1b6a84bafdd4319a1b00a934aec1c",
       "coverage": {
-        "filesScanned": 1665,
-        "linesScanned": 598646,
+        "filesScanned": 1668,
+        "linesScanned": 599954,
         "languages": [
           "javascript",
           "python"
@@ -1484,6 +1484,46 @@
         "scannerVersion": "nti-scanner:0.2.2"
       },
       "findings": [
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "lib/cli/src/crewai_cli/model_catalog.py",
+          "line": 551,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "lib/cli/src/crewai_cli/remote_template/main.py",
+          "line": 210,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "lib/cli/src/crewai_cli/remote_template/main.py",
+          "line": 166,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "lib/cli/src/crewai_cli/skills/main.py",
+          "line": 176,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "lib/cli/src/crewai_cli/enterprise/main.py",
+          "line": 50,
+          "scope": "production"
+        },
         {
           "rule": "SEC-PROMPT-001",
           "severity": "High",
@@ -1519,17 +1559,49 @@
         {
           "rule": "SEC-SSRF-001",
           "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/arxiv_paper_tool/arxiv_paper_tool.py",
-          "line": 85,
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/crewai_platform_tools/integrations_client.py",
+          "line": 156,
           "scope": "production"
         },
         {
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/merge_agent_handler_tool/merge_agent_handler_tool.py",
-          "line": 97,
+          "file": "lib/crewai-tools/src/crewai_tools/tools/brightdata_tool/brightdata_serp.py",
+          "line": 224,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.post()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/brightdata_tool/brightdata_unlocker.py",
+          "line": 141,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into create() prompt argument.",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/db2_search_tool/db2_search_tool.py",
+          "line": 237,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.post()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/serper_scrape_website_tool/serper_scrape_website_tool.py",
+          "line": 65,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.post()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/parallel_tools/parallel_search_tool.py",
+          "line": 104,
           "scope": "production"
         },
         {
@@ -1544,8 +1616,48 @@
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/parallel_tools/parallel_search_tool.py",
-          "line": 104,
+          "file": "lib/crewai-tools/src/crewai_tools/tools/merge_agent_handler_tool/merge_agent_handler_tool.py",
+          "line": 97,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.post()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/patronus_eval_tool/patronus_eval_tool.py",
+          "line": 145,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.post()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/patronus_eval_tool/patronus_predefined_criteria_eval_tool.py",
+          "line": 95,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/contextualai_parse_tool/contextual_parse_tool.py",
+          "line": 100,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.post()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/contextualai_parse_tool/contextual_parse_tool.py",
+          "line": 80,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/contextualai_parse_tool/contextual_parse_tool.py",
+          "line": 89,
           "scope": "production"
         },
         {
@@ -1575,14 +1687,6 @@
         {
           "rule": "SEC-SSRF-001",
           "severity": "High",
-          "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/serper_dev_tool/serper_dev_tool.py",
-          "line": 266,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
           "desc": "Dynamic URL passed to requests.get()",
           "file": "lib/crewai-tools/src/crewai_tools/tools/brave_search_tool/brave_search_tool.py",
           "line": 153,
@@ -1600,80 +1704,8 @@
           "rule": "SEC-SSRF-001",
           "severity": "High",
           "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/patronus_eval_tool/patronus_predefined_criteria_eval_tool.py",
-          "line": 95,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/patronus_eval_tool/patronus_eval_tool.py",
-          "line": 145,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/serper_scrape_website_tool/serper_scrape_website_tool.py",
-          "line": 65,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/brightdata_tool/brightdata_serp.py",
-          "line": 224,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/brightdata_tool/brightdata_unlocker.py",
-          "line": 141,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/serply_api_tool/serply_news_search_tool.py",
-          "line": 89,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/contextualai_parse_tool/contextual_parse_tool.py",
-          "line": 100,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.post()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/contextualai_parse_tool/contextual_parse_tool.py",
-          "line": 80,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/contextualai_parse_tool/contextual_parse_tool.py",
-          "line": 89,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to requests.get()",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/crewai_platform_tools/integrations_client.py",
-          "line": 156,
+          "file": "lib/crewai-tools/src/crewai_tools/tools/serper_dev_tool/serper_dev_tool.py",
+          "line": 266,
           "scope": "production"
         },
         {
@@ -1685,12 +1717,36 @@
           "scope": "production"
         },
         {
-          "rule": "SEC-PROMPT-001",
+          "rule": "SEC-SSRF-001",
           "severity": "High",
-          "desc": "Untrusted value interpolated into create() prompt argument.",
-          "file": "lib/crewai-tools/src/crewai_tools/tools/db2_search_tool/db2_search_tool.py",
-          "line": 237,
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/arxiv_paper_tool/arxiv_paper_tool.py",
+          "line": 85,
           "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to requests.get()",
+          "file": "lib/crewai-tools/src/crewai_tools/tools/serply_api_tool/serply_news_search_tool.py",
+          "line": 89,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SQL-001",
+          "severity": "Critical",
+          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
+          "file": "lib/crewai-tools/tests/tools/test_oracle_vector_search_tool_integration.py",
+          "line": 139,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-SQL-001",
+          "severity": "Critical",
+          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
+          "file": "lib/crewai-tools/tests/tools/test_oracle_vector_search_tool_integration.py",
+          "line": 150,
+          "scope": "test"
         },
         {
           "rule": "SEC-SQL-001",
@@ -1733,22 +1789,6 @@
           "scope": "test"
         },
         {
-          "rule": "SEC-SQL-001",
-          "severity": "Critical",
-          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
-          "file": "lib/crewai-tools/tests/tools/test_oracle_vector_search_tool_integration.py",
-          "line": 139,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-SQL-001",
-          "severity": "Critical",
-          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
-          "file": "lib/crewai-tools/tests/tools/test_oracle_vector_search_tool_integration.py",
-          "line": 150,
-          "scope": "test"
-        },
-        {
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
@@ -1765,43 +1805,27 @@
           "scope": "production"
         },
         {
-          "rule": "SEC-MCP-001",
+          "rule": "SEC-A2A-001",
           "severity": "High",
-          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
-          "file": "lib/crewai/src/crewai/tools/mcp_tool_wrapper.py",
-          "line": 167,
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/__init__.py",
+          "line": 0,
           "scope": "production"
         },
         {
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/agent/core.py",
+          "file": "lib/crewai/src/crewai/a2a/config.py",
           "line": 0,
           "scope": "production"
         },
         {
-          "rule": "SEC-SSRF-001",
+          "rule": "SEC-A2A-001",
           "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "lib/crewai/src/crewai/skills/registry.py",
-          "line": 365,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/src/crewai/mcp/tool_resolver.py",
-          "line": 407,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
-          "file": "lib/crewai/src/crewai/mcp/client.py",
-          "line": 186,
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/errors.py",
+          "line": 0,
           "scope": "production"
         },
         {
@@ -1824,22 +1848,6 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/__init__.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/errors.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
           "file": "lib/crewai/src/crewai/a2a/wrapper.py",
           "line": 0,
           "scope": "production"
@@ -1848,7 +1856,71 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/config.py",
+          "file": "lib/crewai/src/crewai/agent/core.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
+          "file": "lib/crewai/src/crewai/tools/mcp_tool_wrapper.py",
+          "line": 167,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/src/crewai/mcp/tool_resolver.py",
+          "line": 407,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
+          "file": "lib/crewai/src/crewai/mcp/client.py",
+          "line": 186,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to httpx.get()",
+          "file": "lib/crewai/src/crewai/skills/registry.py",
+          "line": 365,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SQL-001",
+          "severity": "Critical",
+          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
+          "file": "lib/crewai/src/crewai/memory/storage/kickoff_task_outputs_storage.py",
+          "line": 163,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/agent/internal/meta.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into execute() prompt argument.",
+          "file": "lib/crewai/src/crewai/a2a/utils/delegation.py",
+          "line": 644,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/utils/transport.py",
           "line": 0,
           "scope": "production"
         },
@@ -1856,7 +1928,71 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/auth/utils.py",
+          "file": "lib/crewai/src/crewai/a2a/utils/task.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/utils/content_type.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/utils/response_model.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/__init__.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/server.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/base.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/registry.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/updates/__init__.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/updates/base.py",
           "line": 0,
           "scope": "production"
         },
@@ -1888,143 +2024,7 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/utils/content_type.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/utils/task.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/utils/response_model.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into execute() prompt argument.",
-          "file": "lib/crewai/src/crewai/a2a/utils/delegation.py",
-          "line": 644,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/utils/transport.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/updates/__init__.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/updates/base.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/__init__.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/server.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/registry.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/base.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/prompt.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/__init__.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/validator.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/client_extension.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/server_extension.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/updates/polling/handler.py",
-          "line": 0,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/a2a/updates/push_notifications/handler.py",
+          "file": "lib/crewai/src/crewai/a2a/auth/utils.py",
           "line": 0,
           "scope": "production"
         },
@@ -2048,16 +2048,56 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/src/crewai/agent/internal/meta.py",
+          "file": "lib/crewai/src/crewai/a2a/updates/push_notifications/handler.py",
           "line": 0,
           "scope": "production"
         },
         {
-          "rule": "SEC-SQL-001",
-          "severity": "Critical",
-          "desc": "SQL statement interpolated into execute() instead of bound parameters.",
-          "file": "lib/crewai/src/crewai/memory/storage/kickoff_task_outputs_storage.py",
-          "line": 163,
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/updates/polling/handler.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/__init__.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/client_extension.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/server_extension.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/prompt.py",
+          "line": 0,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/src/crewai/a2a/extensions/a2ui/validator.py",
+          "line": 0,
           "scope": "production"
         },
         {
@@ -2065,6 +2105,70 @@
           "severity": "High",
           "desc": "A2A communication without identity verification.",
           "file": "lib/crewai/tests/project/test_json_loader.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/agents/test_agent_a2a_wrapping.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/agents/test_llm_routing.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/agents/test_a2a_trust_completion_status.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/agents/test_agent_a2a_kickoff.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/agents/test_agent_spreadsheets.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/a2a/test_a2a_integration.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/a2a/test_server_schemes.py",
+          "line": 0,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-A2A-001",
+          "severity": "High",
+          "desc": "A2A communication without identity verification.",
+          "file": "lib/crewai/tests/a2a/test_wrapper_withheld_tools.py",
           "line": 0,
           "scope": "test"
         },
@@ -2101,75 +2205,19 @@
           "scope": "test"
         },
         {
-          "rule": "SEC-A2A-001",
+          "rule": "SEC-MCP-001",
           "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/agents/test_llm_routing.py",
-          "line": 0,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/agents/test_agent_spreadsheets.py",
-          "line": 0,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/agents/test_a2a_trust_completion_status.py",
-          "line": 0,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/agents/test_agent_a2a_kickoff.py",
-          "line": 0,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/agents/test_agent_a2a_wrapping.py",
-          "line": 0,
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_client_server_info.py",
+          "line": 11,
           "scope": "test"
         },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_tool_result_content.py",
-          "line": 64,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_conformance.py",
-          "line": 179,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_sse_transport.py",
-          "line": 89,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_session.py",
-          "line": 63,
+          "file": "lib/crewai/tests/mcp/test_client_connect_auth.py",
+          "line": 84,
           "scope": "test"
         },
         {
@@ -2192,22 +2240,6 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_stdio_transport.py",
-          "line": 64,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_client_connect_auth.py",
-          "line": 84,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-MCP-001",
-          "severity": "High",
-          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
           "file": "lib/crewai/tests/mcp/test_client_tool_execution_auth.py",
           "line": 34,
           "scope": "test"
@@ -2216,8 +2248,8 @@
           "rule": "SEC-MCP-001",
           "severity": "High",
           "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
-          "file": "lib/crewai/tests/mcp/test_client_server_info.py",
-          "line": 11,
+          "file": "lib/crewai/tests/mcp/test_tool_result_content.py",
+          "line": 64,
           "scope": "test"
         },
         {
@@ -2229,26 +2261,42 @@
           "scope": "test"
         },
         {
-          "rule": "SEC-A2A-001",
+          "rule": "SEC-MCP-001",
           "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/a2a/test_wrapper_withheld_tools.py",
-          "line": 0,
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_stdio_transport.py",
+          "line": 64,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_sse_transport.py",
+          "line": 89,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpclient' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_conformance.py",
+          "line": 179,
+          "scope": "test"
+        },
+        {
+          "rule": "SEC-MCP-001",
+          "severity": "High",
+          "desc": "MCP client 'mcpsession' constructed without authentication parameters.",
+          "file": "lib/crewai/tests/mcp/test_session.py",
+          "line": 63,
           "scope": "test"
         },
         {
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/a2a/test_server_schemes.py",
-          "line": 0,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/a2a/test_a2a_integration.py",
+          "file": "lib/crewai/tests/a2a/utils/test_task.py",
           "line": 0,
           "scope": "test"
         },
@@ -2264,57 +2312,9 @@
           "rule": "SEC-A2A-001",
           "severity": "High",
           "desc": "A2A communication without identity verification.",
-          "file": "lib/crewai/tests/a2a/utils/test_task.py",
-          "line": 0,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-A2A-001",
-          "severity": "High",
-          "desc": "A2A communication without identity verification.",
           "file": "lib/crewai/tests/a2a/extensions/test_a2ui_schema_conformance.py",
           "line": 0,
           "scope": "test"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "lib/cli/src/crewai_cli/model_catalog.py",
-          "line": 551,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "lib/cli/src/crewai_cli/remote_template/main.py",
-          "line": 210,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "lib/cli/src/crewai_cli/remote_template/main.py",
-          "line": 166,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "lib/cli/src/crewai_cli/skills/main.py",
-          "line": 176,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to httpx.get()",
-          "file": "lib/cli/src/crewai_cli/enterprise/main.py",
-          "line": 50,
-          "scope": "production"
         }
       ],
       "complianceGaps": [
@@ -2323,27 +2323,36 @@
           "pillar": "Identity",
           "severity": "Info",
           "desc": "Agent declared with no cryptographic identity binding in this module.",
-          "occurrences": 235,
+          "occurrences": 236,
           "remediation": "Bind each agent to a signing identity and verify it before use.",
-          "file": "scripts/wharf_runner.py"
+          "file": "scripts/age90_file_input_runner.py"
         },
         {
           "rule": "NTI-AUDIT-001",
           "pillar": "Audit",
           "severity": "Info",
           "desc": "Agent constructed with no audit-trail implementation in this module.",
-          "occurrences": 180,
+          "occurrences": 181,
           "remediation": "Record each agent action in an append-only, hash-chained log.",
-          "file": "scripts/wharf_runner.py"
+          "file": "scripts/age90_file_input_runner.py"
         },
         {
           "rule": "NTI-PERS-001",
           "pillar": "Persistence",
           "severity": "Info",
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
-          "occurrences": 173,
+          "occurrences": 174,
           "remediation": "Persist agent state with a verifiable integrity check.",
-          "file": "scripts/wharf_runner.py"
+          "file": "scripts/age90_file_input_runner.py"
+        },
+        {
+          "rule": "NTI-CONS-001",
+          "pillar": "Consensus",
+          "severity": "Info",
+          "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
+          "occurrences": 82,
+          "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
+          "file": "lib/cli/src/crewai_cli/templates/flow/crews/content_crew/content_crew.py"
         },
         {
           "rule": "NTI-GOV-001",
@@ -2362,15 +2371,6 @@
           "occurrences": 26,
           "remediation": "Grant an explicit capability for every declared tool.",
           "file": "lib/crewai-tools/tests/base_tool_test.py"
-        },
-        {
-          "rule": "NTI-CONS-001",
-          "pillar": "Consensus",
-          "severity": "Info",
-          "desc": "Multi-agent system (3 agents) with no consensus or arbitration step.",
-          "occurrences": 82,
-          "remediation": "Add an explicit arbitration step for conflicting agent outputs.",
-          "file": "lib/crewai/tests/test_artifacts.py"
         },
         {
           "rule": "NTI-PQC-001",
@@ -2401,10 +2401,10 @@
       "trend": null,
       "fix": null,
       "repoUrl": "https://github.com/abisheakp197/Neutral-Trust-Infrastructure",
-      "commit": "ad6ae7fd86aac8547e4ba857aa78a8aba6e4ec76",
+      "commit": "a3c81b5aac8f2c30b38ea2297ff5eac7f56a578a",
       "coverage": {
-        "filesScanned": 249,
-        "linesScanned": 62020,
+        "filesScanned": 252,
+        "linesScanned": 62734,
         "languages": [
           "javascript",
           "python",
@@ -2418,6 +2418,62 @@
         "scannerVersion": "nti-scanner:0.2.2"
       },
       "findings": [
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "packages/nti-conformance/src/nti_conformance/authority_state_lookup.py",
+          "line": 69,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-SSRF-001",
+          "severity": "High",
+          "desc": "Dynamic URL passed to urllib.request.urlopen()",
+          "file": "packages/nti-three-domain/nti_domain/client.py",
+          "line": 66,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into run() prompt argument.",
+          "file": "integrations/agentic-datacenter/risk/run_risk_cases.py",
+          "line": 169,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into run() prompt argument.",
+          "file": "integrations/agentic-datacenter/ar/run_ar_cases.py",
+          "line": 210,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into run() prompt argument.",
+          "file": "integrations/agentic-datacenter/ar/run_fc_cases.py",
+          "line": 234,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-PROMPT-001",
+          "severity": "High",
+          "desc": "Untrusted value interpolated into run() prompt argument.",
+          "file": "reports/participant-evaluations/creduent/jcs_boundary.py",
+          "line": 52,
+          "scope": "production"
+        },
+        {
+          "rule": "SEC-CMD-001",
+          "severity": "Critical",
+          "desc": "subprocess.run called with shell=True",
+          "file": "reports/participant-evaluations/emilia/test_emilia.py",
+          "line": 155,
+          "scope": "test"
+        },
         {
           "rule": "SEC-MCP-001",
           "severity": "High",
@@ -2457,74 +2513,9 @@
           "file": "deploy/nti-proxy/ntiproxy/oidc.py",
           "line": 135,
           "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into run() prompt argument.",
-          "file": "integrations/agentic-datacenter/risk/run_risk_cases.py",
-          "line": 169,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into run() prompt argument.",
-          "file": "integrations/agentic-datacenter/ar/run_ar_cases.py",
-          "line": 210,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into run() prompt argument.",
-          "file": "integrations/agentic-datacenter/ar/run_fc_cases.py",
-          "line": 234,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "packages/nti-three-domain/nti_domain/client.py",
-          "line": 66,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-SSRF-001",
-          "severity": "High",
-          "desc": "Dynamic URL passed to urllib.request.urlopen()",
-          "file": "packages/nti-conformance/src/nti_conformance/authority_state_lookup.py",
-          "line": 69,
-          "scope": "production"
-        },
-        {
-          "rule": "SEC-CMD-001",
-          "severity": "Critical",
-          "desc": "subprocess.run called with shell=True",
-          "file": "reports/participant-evaluations/emilia/test_emilia.py",
-          "line": 155,
-          "scope": "test"
-        },
-        {
-          "rule": "SEC-PROMPT-001",
-          "severity": "High",
-          "desc": "Untrusted value interpolated into run() prompt argument.",
-          "file": "reports/participant-evaluations/creduent/jcs_boundary.py",
-          "line": 52,
-          "scope": "production"
         }
       ],
       "complianceGaps": [
-        {
-          "rule": "NTI-CAPDIFF-001",
-          "pillar": "Governance",
-          "severity": "Info",
-          "desc": "3 of 3 tool(s) declared without grant_capability().",
-          "occurrences": 2,
-          "remediation": "Grant an explicit capability for every declared tool.",
-          "file": "deploy/nti-verify/mcp_server.py"
-        },
         {
           "rule": "NTI-PQC-001",
           "pillar": "Identity",
@@ -2559,6 +2550,15 @@
           "desc": "Agent constructed with no integrity-verified state persistence in this module.",
           "occurrences": 1,
           "remediation": "Persist agent state with a verifiable integrity check.",
+          "file": "integrations/strands/capability-gated-tool-calls/capability_gate.py"
+        },
+        {
+          "rule": "NTI-CAPDIFF-001",
+          "pillar": "Governance",
+          "severity": "Info",
+          "desc": "2 of 2 tool(s) declared without grant_capability().",
+          "occurrences": 2,
+          "remediation": "Grant an explicit capability for every declared tool.",
           "file": "integrations/strands/capability-gated-tool-calls/capability_gate.py"
         }
       ],
